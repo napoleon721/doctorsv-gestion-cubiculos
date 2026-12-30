@@ -1,0 +1,6817 @@
+{
+  "inventory": [
+    {
+      "id": 1,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": "OptiPlex 3080",
+      "activoPc": "PC-1001",
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": "MON-2001",
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 2,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 3,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 4,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 5,
+      "estado": "REPARACION",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 6,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 7,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 8,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 9,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 10,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 11,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 12,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 13,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 14,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 15,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 16,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 17,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 18,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 19,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": {
+        "activo": null,
+        "marca": null
+      },
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 20,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 21,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 22,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 23,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 24,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 25,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 26,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 27,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 28,
+      "estado": "INCOMPLETO",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": false,
+      "monitor": null,
+      "hub": true,
+      "observaciones": "FALTA MONITOR, HEADSET DAÑADO 17/08/26",
+      "ultimoMovimiento": "30/07/2026",
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 29,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "SE TRASLADA POR FILTRACIONES",
+      "ultimoMovimiento": "03/08/2026",
+      "ubicacionAnterior": 111,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 30,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "SE TRASLADA POR FILTRACIONES",
+      "ultimoMovimiento": "03/08/2026",
+      "ubicacionAnterior": 112,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 31,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "SE TRASLADA POR FILTRACIONES",
+      "ultimoMovimiento": "03/08/2026",
+      "ubicacionAnterior": 113,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 32,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "SE TRASLADA POR FILTRACIONES",
+      "ultimoMovimiento": "03/08/2026",
+      "ubicacionAnterior": 84,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 33,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "SE TRASLADA POR FILTRACIONES",
+      "ultimoMovimiento": "03/08/2026",
+      "ubicacionAnterior": 93,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 34,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 35,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 36,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SIN EQUIPO",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 37,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": "30/07/2026",
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 38,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 39,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 40,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 41,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 42,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 43,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 44,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 45,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 46,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": "30/07/2026",
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 47,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": "30/07/2026",
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 48,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 49,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 50,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 51,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 52,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 53,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 54,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 55,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 56,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 57,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 58,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 59,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 60,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 61,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 62,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 63,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 64,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 65,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 66,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 67,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 68,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 69,
+      "estado": "INHABILITADO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "POR FILTRACION",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 70,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 71,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 72,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 73,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 74,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 75,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 76,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 77,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 78,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 79,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 80,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 81,
+      "estado": "INHABILITADO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SE TRALADA POR FILTRACIONES ",
+      "ultimoMovimiento": "03/08/2026",
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 82,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 83,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 84,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": false,
+      "observaciones": " DIADEMA DE HEADSET DAÑADO; SE TRASLADA LA DEL 137 EL 17/08/26",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 85,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 86,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 87,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 88,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 89,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 90,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 91,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 92,
+      "estado": "DISPONIBLE",
+      "marca": "HP",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "HP"
+      },
+      "hub": true,
+      "observaciones": "SE TRALADA POR FILTRACIONES ",
+      "ultimoMovimiento": "03/08/2026",
+      "ubicacionAnterior": 81,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 93,
+      "estado": "INHABILITADO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SE TRALADA POR FILTRACIONES ",
+      "ultimoMovimiento": "03/08/2026",
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 94,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 95,
+      "estado": "DISPONIBLE",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 96,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 97,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 98,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 99,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 100,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 101,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 102,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 103,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 104,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 105,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 106,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 107,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 108,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": false,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 109,
+      "estado": "DISPONIBLE",
+      "marca": "HP",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "HP"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 110,
+      "estado": "DISPONIBLE",
+      "marca": "HP",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "HP"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 111,
+      "estado": "INHABILITADO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SE TRALADA POR FILTRACIONES ",
+      "ultimoMovimiento": "03/08/2026",
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 112,
+      "estado": "INHABILITADO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SE TRALADA POR FILTRACIONES ",
+      "ultimoMovimiento": "03/08/2026",
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 113,
+      "estado": "INHABILITADO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "SE TRALADA POR FILTRACIONES ",
+      "ultimoMovimiento": "03/08/2026",
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 114,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 115,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 116,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 117,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 118,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 119,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 120,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 121,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 122,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 123,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 124,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 125,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 126,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 127,
+      "estado": "DISPONIBLE",
+      "marca": "HP",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "HP"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 128,
+      "estado": "DISPONIBLE",
+      "marca": "HP",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "HP"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 129,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 130,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 131,
+      "estado": "INHABILITADO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "POR FILTRACION",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 132,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "EQUIPO EN MANTENIMIENTO PC, MOUSE, HEADSET  ENTREGADOS A IT 17/07/26, PC MARCA DELL",
+      "ultimoMovimiento": "29/07/2026",
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 133,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 134,
+      "estado": "DISPONIBLE",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 135,
+      "estado": "RESERVADO",
+      "marca": "DELL",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "DELL"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 136,
+      "estado": "RESERVADO",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 137,
+      "estado": "RESERVADO",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": false,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "SE TRASLDADO HEADSET A ESPACIO 84  17/08/26",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 138,
+      "estado": "RESERVADO",
+      "marca": "LENOVO",
+      "modelo": null,
+      "activoPc": null,
+      "mouse": true,
+      "headset": true,
+      "monitor": {
+        "activo": null,
+        "marca": "LENOVO"
+      },
+      "hub": true,
+      "observaciones": "",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 139,
+      "estado": "INHABILITADO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "POR FILTRACIONES",
+      "ultimoMovimiento": null,
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    },
+    {
+      "id": 140,
+      "estado": "VACIO",
+      "marca": null,
+      "modelo": null,
+      "activoPc": null,
+      "mouse": false,
+      "headset": false,
+      "monitor": null,
+      "hub": false,
+      "observaciones": "COMPLEMENTO DE ESPACIOS",
+      "ultimoMovimiento": "30/07/2026",
+      "ubicacionAnterior": null,
+      "categoria": "",
+      "doctor": null,
+      "horario": null
+    }
+  ],
+  "movements": [
+    {
+      "id": "mov-1",
+      "fecha": "24/07/2026",
+      "equipo": "MOUSE",
+      "espacio": 125,
+      "accion": "Reemplazo",
+      "activo": null,
+      "origen": "BODEGA",
+      "destino": "125",
+      "falla": "FALLA EN SCROLL",
+      "obs": "SE SUSTITUYEN UNIDADES POR UNA NUEVA DE RESPALDO"
+    },
+    {
+      "id": "mov-2",
+      "fecha": "24/07/2026",
+      "equipo": "MOUSE",
+      "espacio": 126,
+      "accion": "Reemplazo",
+      "activo": null,
+      "origen": "BODEGA",
+      "destino": "125",
+      "falla": "FALLA EN SCROLL",
+      "obs": "SE SUSTITUYEN UNIDADES POR UNA NUEVA DE RESPALDO"
+    },
+    {
+      "id": "mov-3",
+      "fecha": "25/07/2026",
+      "equipo": "MOUSE",
+      "espacio": 84,
+      "accion": "Cambio",
+      "activo": null,
+      "origen": "84",
+      "destino": "140",
+      "falla": "FALLA EN SCROLL",
+      "obs": "FUNCIONAN POSTERIOR A PERIODO DE INACTIVIDAD"
+    },
+    {
+      "id": "mov-4",
+      "fecha": "26/07/2026",
+      "equipo": "MOUSE",
+      "espacio": 66,
+      "accion": "Cambio",
+      "activo": null,
+      "origen": "66",
+      "destino": "138",
+      "falla": "FALLA EN SCROLL",
+      "obs": "FUNCIONAN POSTERIOR A PERIODO DE INACTIVIDAD"
+    },
+    {
+      "id": "mov-5",
+      "fecha": "26/07/2026",
+      "equipo": "MOUSE",
+      "espacio": 75,
+      "accion": "Cambio",
+      "activo": null,
+      "origen": "75",
+      "destino": "137",
+      "falla": "FALLA EN SCROLL",
+      "obs": "FUNCIONAN POSTERIOR A PERIODO DE INACTIVIDAD"
+    },
+    {
+      "id": "mov-6",
+      "fecha": "26/07/2026",
+      "equipo": "MOUSE",
+      "espacio": 70,
+      "accion": "Cambio",
+      "activo": null,
+      "origen": "70",
+      "destino": "135",
+      "falla": "FALLA EN SCROLL",
+      "obs": "FUNCIONAN POSTERIOR A PERIODO DE INACTIVIDAD"
+    },
+    {
+      "id": "mov-7",
+      "fecha": "28/07/2026",
+      "equipo": "MOUSE",
+      "espacio": 70,
+      "accion": "Reemplazo",
+      "activo": null,
+      "origen": "BODEGA",
+      "destino": "70",
+      "falla": "FALLA EN SCROLL",
+      "obs": "SE SUSTITUYE UNIDAD POR UNA NUEVA DE RESPALDO"
+    },
+    {
+      "id": "mov-8",
+      "fecha": "28/07/2026",
+      "equipo": "MOUSE",
+      "espacio": 99,
+      "accion": "Cambio",
+      "activo": null,
+      "origen": "99",
+      "destino": "135",
+      "falla": "FALLA EN SCROLL",
+      "obs": "FUNCIONAN POSTERIOR A PERIODO DE INACTIVIDAD"
+    },
+    {
+      "id": "mov-9",
+      "fecha": "29/07/2026",
+      "equipo": "MOUSE",
+      "espacio": 81,
+      "accion": "Reemplazo",
+      "activo": null,
+      "origen": "BODEGA",
+      "destino": "81",
+      "falla": "FALLA EN SCROLL",
+      "obs": "SE SUSTITUYE UNIDAD POR UNA NUEVA DE RESPALDO"
+    },
+    {
+      "id": "mov-10",
+      "fecha": "29/07/2026",
+      "equipo": "PC",
+      "espacio": 132,
+      "accion": "Reintegro",
+      "activo": null,
+      "origen": "REPARACION",
+      "destino": "132",
+      "falla": "N/A",
+      "obs": "REINTEGRO DE EQUIPO EN REPARACION"
+    },
+    {
+      "id": "mov-11",
+      "fecha": "30/07/2026",
+      "equipo": "MOUSE",
+      "espacio": 96,
+      "accion": "Reemplazo",
+      "activo": null,
+      "origen": "BODEGA",
+      "destino": "96",
+      "falla": "FALLA EN SCROLL",
+      "obs": "SE SUSTITUYE UNIDAD POR UNA NUEVA DE RESPALDO"
+    },
+    {
+      "id": "mov-12",
+      "fecha": "30/07/2026",
+      "equipo": "PC",
+      "espacio": 44,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "44",
+      "destino": "138",
+      "falla": "N/A",
+      "obs": "AJUSTE DE ESPACIOS ADMINISTRATIVOS"
+    },
+    {
+      "id": "mov-13",
+      "fecha": "30/07/2026",
+      "equipo": "PC",
+      "espacio": 45,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "45",
+      "destino": "137",
+      "falla": "N/A",
+      "obs": "AJUSTE DE ESPACIOS ADMINISTRATIVOS"
+    },
+    {
+      "id": "mov-14",
+      "fecha": "30/07/2026",
+      "equipo": "PC",
+      "espacio": 43,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "43",
+      "destino": "136",
+      "falla": "N/A",
+      "obs": "AJUSTE DE ESPACIOS ADMINISTRATIVOS"
+    },
+    {
+      "id": "mov-15",
+      "fecha": "30/07/2026",
+      "equipo": "PC",
+      "espacio": 42,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "42",
+      "destino": "135",
+      "falla": "N/A",
+      "obs": "AJUSTE DE ESPACIOS ADMINISTRATIVOS"
+    },
+    {
+      "id": "mov-16",
+      "fecha": "30/07/2026",
+      "equipo": "EQUIPO TOTAL",
+      "espacio": 28,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "28",
+      "destino": "37",
+      "falla": "N/A",
+      "obs": "OPTIMIZACION DE ESPACIOS"
+    },
+    {
+      "id": "mov-17",
+      "fecha": "30/07/2026",
+      "equipo": "EQUIPO TOTAL",
+      "espacio": 29,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "29",
+      "destino": "46",
+      "falla": "N/A",
+      "obs": "OPTIMIZACION DE ESPACIOS"
+    },
+    {
+      "id": "mov-18",
+      "fecha": "30/07/2026",
+      "equipo": "EQUIPO TOTAL",
+      "espacio": 30,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "30",
+      "destino": "47",
+      "falla": "N/A",
+      "obs": "OPTIMIZACION DE ESPACIOS"
+    },
+    {
+      "id": "mov-19",
+      "fecha": "30/07/2026",
+      "equipo": "MONITOR",
+      "espacio": 140,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "140",
+      "destino": "56",
+      "falla": "N/A",
+      "obs": "OPTIMIZACION DE ESPACIOS"
+    },
+    {
+      "id": "mov-20",
+      "fecha": "30/07/2026",
+      "equipo": "EQUIPO PARCIAL",
+      "espacio": 140,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "140",
+      "destino": "28",
+      "falla": "N/A",
+      "obs": "OPTIMIZACION DE ESPACIOS ( SE MUEVE: PC, MAUSE, HUB, HEADSET)"
+    },
+    {
+      "id": "mov-21",
+      "fecha": "01/08/2026",
+      "equipo": "HUB",
+      "espacio": 46,
+      "accion": "Mantenimiento",
+      "activo": null,
+      "origen": "46",
+      "destino": "-",
+      "falla": "FALLA INTERNA DE PIEZA",
+      "obs": "IT REALIZANDO MANTENIMIENTO."
+    },
+    {
+      "id": "mov-22",
+      "fecha": "01/08/2026",
+      "equipo": "HUB",
+      "espacio": 46,
+      "accion": "Reintegro",
+      "activo": null,
+      "origen": "46",
+      "destino": "46",
+      "falla": "SOLVENTA FALLA EN PIEZA",
+      "obs": "IT REPORTA PIEZA ESTABA SUCIA Y POSTERIOR A MANTENIMIENTO NO PRESENTA FALLAS"
+    },
+    {
+      "id": "mov-23",
+      "fecha": "02/08/2026",
+      "equipo": "MOUSE",
+      "espacio": 113,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "113",
+      "destino": "132",
+      "falla": "FALLA EN SCROLL",
+      "obs": "FUNCIONA POSTERIOR A PERIODO DE INACTIVIDAD"
+    },
+    {
+      "id": "mov-24",
+      "fecha": "03/08/2026",
+      "equipo": "EQUIPO TOTAL",
+      "espacio": 93,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "93",
+      "destino": "33",
+      "falla": "N/A",
+      "obs": "SE TRASLADA POR FILTRACION EN ESPACIO DE ORIGEN"
+    },
+    {
+      "id": "mov-25",
+      "fecha": "04/08/2026",
+      "equipo": "EQUIPO TOTAL",
+      "espacio": 81,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "81",
+      "destino": "92",
+      "falla": "N/A",
+      "obs": "SE TRASLADA POR FILTRACION EN ESPACIO DE ORIGEN"
+    },
+    {
+      "id": "mov-26",
+      "fecha": "05/08/2026",
+      "equipo": "EQUIPO TOTAL",
+      "espacio": 111,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "111",
+      "destino": "29",
+      "falla": "N/A",
+      "obs": "SE TRASLADA POR FILTRACION EN ESPACIO DE ORIGEN"
+    },
+    {
+      "id": "mov-27",
+      "fecha": "06/08/2026",
+      "equipo": "EQUIPO TOTAL",
+      "espacio": 112,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "112",
+      "destino": "30",
+      "falla": "N/A",
+      "obs": "SE TRASLADA POR FILTRACION EN ESPACIO DE ORIGEN"
+    },
+    {
+      "id": "mov-28",
+      "fecha": "07/08/2026",
+      "equipo": "EQUIPO TOTAL",
+      "espacio": 113,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "113",
+      "destino": "31",
+      "falla": "N/A",
+      "obs": "SE TRASLADA POR FILTRACION EN ESPACIO DE ORIGEN"
+    },
+    {
+      "id": "mov-29",
+      "fecha": "08/08/2026",
+      "equipo": "EQUIPO TOTAL",
+      "espacio": 84,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "84",
+      "destino": "32",
+      "falla": "N/A",
+      "obs": "SE TRASLADA POR FILTRACION EN ESPACIO DE ORIGEN"
+    },
+    {
+      "id": "mov-30",
+      "fecha": "17/08/2026",
+      "equipo": "HEADSET",
+      "espacio": 84,
+      "accion": "RETIRO",
+      "activo": null,
+      "origen": "84",
+      "destino": "",
+      "falla": "DAÑO DE DIADEMA",
+      "obs": "SE REPORTA IT DADO QUE NO SE TIENE STOP"
+    },
+    {
+      "id": "mov-31",
+      "fecha": "17/08/2026",
+      "equipo": "HEADSET",
+      "espacio": 137,
+      "accion": "Traslado",
+      "activo": null,
+      "origen": "137",
+      "destino": "84",
+      "falla": "N/A",
+      "obs": "SE TRASLADA DE ESTE ESPACIO DADO QUE ES DE USO ADMINISTRATIVO Y SE NECESTA  MANTENER DISPONIBLE ESPACIO 84"
+    },
+    {
+      "id": "mov-32",
+      "fecha": "17/08/2026",
+      "equipo": "HEADSET",
+      "espacio": 28,
+      "accion": "Retiro",
+      "activo": null,
+      "origen": "28",
+      "destino": "",
+      "falla": "CONTROL DE VOLUMEN DAÑADO",
+      "obs": "SE REPORTA IT DADO QUE NO SE TIENE STOP, NO SE REALIZA TRASLADO DADO QUE ESPACIO ESTA INCOMPLETO AL MOMENTO"
+    }
+  ],
+  "doctors": [
+    {
+      "id": 1,
+      "nombre": "DIEGO FLORES GOMEZ",
+      "correo": "diego.flores@demo-clinica.sv",
+      "jvpm": "JVPM-90000",
+      "grupo": "Grupo 2",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1000",
+      "tcaUsuario": "DEMO100",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 2,
+      "nombre": "DIANA CLAUDIA PINEDA SORTO",
+      "correo": "diana.pineda@demo-clinica.sv",
+      "jvpm": "JVPM-90001",
+      "grupo": "Grupo 2",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1001",
+      "tcaUsuario": "DEMO101",
+      "placa": "P100037",
+      "espacio": null
+    },
+    {
+      "id": 3,
+      "nombre": "MARCOS JAVIER HENRIQUEZ MEJIA",
+      "correo": "marcos.henriquez@demo-clinica.sv",
+      "jvpm": "JVPM-90002",
+      "grupo": "Grupo 2",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1002",
+      "tcaUsuario": "DEMO102",
+      "placa": "P100074",
+      "espacio": null
+    },
+    {
+      "id": 4,
+      "nombre": "DIANA CALDERON QUINTANILLA",
+      "correo": "carlos.quintanilla@demo-clinica.sv",
+      "jvpm": "JVPM-90003",
+      "grupo": "Grupo 2",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1003",
+      "tcaUsuario": "DEMO103",
+      "placa": "P100111",
+      "espacio": null
+    },
+    {
+      "id": 5,
+      "nombre": "ELENA LINARES JUAREZ",
+      "correo": "elena.linares@demo-clinica.sv",
+      "jvpm": "JVPM-90004",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1004",
+      "tcaUsuario": "DEMO104",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 6,
+      "nombre": "DANIELA AYALA QUINTANILLA",
+      "correo": "daniela.ayala@demo-clinica.sv",
+      "jvpm": "JVPM-90005",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1005",
+      "tcaUsuario": "DEMO105",
+      "placa": "P100185",
+      "espacio": null
+    },
+    {
+      "id": 7,
+      "nombre": "NELSON UMAÑA SANDOVAL",
+      "correo": "nelson.umana@demo-clinica.sv",
+      "jvpm": "JVPM-90006",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1006",
+      "tcaUsuario": "DEMO106",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 8,
+      "nombre": "LILIANA AGUILAR FLORES",
+      "correo": "liliana.aguilar@demo-clinica.sv",
+      "jvpm": "JVPM-90007",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1007",
+      "tcaUsuario": "DEMO107",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 9,
+      "nombre": "ALEJANDRO FERNANDO UMAÑA TORRES",
+      "correo": "alejandro.umana@demo-clinica.sv",
+      "jvpm": "JVPM-90008",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1008",
+      "tcaUsuario": "DEMO108",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 10,
+      "nombre": "ANDRES CARMEN HENRIQUEZ SOLIS",
+      "correo": "andres.henriquez@demo-clinica.sv",
+      "jvpm": "JVPM-90009",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1009",
+      "tcaUsuario": "DEMO109",
+      "placa": "P100333",
+      "espacio": null
+    },
+    {
+      "id": 11,
+      "nombre": "TERESA XIMENA AYALA CASTRO",
+      "correo": "teresa.ayala@demo-clinica.sv",
+      "jvpm": "JVPM-90010",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1010",
+      "tcaUsuario": "DEMO110",
+      "placa": "P100370",
+      "espacio": null
+    },
+    {
+      "id": 12,
+      "nombre": "VICTOR MOLINA MEJIA",
+      "correo": "victor.molina@demo-clinica.sv",
+      "jvpm": "JVPM-90011",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1011",
+      "tcaUsuario": "DEMO111",
+      "placa": "P100407",
+      "espacio": null
+    },
+    {
+      "id": 13,
+      "nombre": "LUIS ZAVALA TORRES",
+      "correo": "luis.zavala@demo-clinica.sv",
+      "jvpm": "JVPM-90012",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1012",
+      "tcaUsuario": "DEMO112",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 14,
+      "nombre": "DANIEL ESCOBAR MELENDEZ",
+      "correo": "daniel.escobar@demo-clinica.sv",
+      "jvpm": "JVPM-90013",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1013",
+      "tcaUsuario": "DEMO113",
+      "placa": "P100481",
+      "espacio": null
+    },
+    {
+      "id": 15,
+      "nombre": "DIANA CALDERON GOMEZ",
+      "correo": "diana.calderon@demo-clinica.sv",
+      "jvpm": "JVPM-90014",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1014",
+      "tcaUsuario": "DEMO114",
+      "placa": "P100518",
+      "espacio": null
+    },
+    {
+      "id": 16,
+      "nombre": "PAOLA VALLE GOMEZ",
+      "correo": "paola.valle@demo-clinica.sv",
+      "jvpm": "JVPM-90015",
+      "grupo": "Grupo 2",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1015",
+      "tcaUsuario": "DEMO115",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 17,
+      "nombre": "CLAUDIA LILIANA GUEVARA ROMERO",
+      "correo": "claudia.guevara@demo-clinica.sv",
+      "jvpm": "JVPM-90016",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1016",
+      "tcaUsuario": "DEMO116",
+      "placa": "P100592",
+      "espacio": null
+    },
+    {
+      "id": 18,
+      "nombre": "SOFIA PATRICIA UMAÑA LARA",
+      "correo": "sofia.umana@demo-clinica.sv",
+      "jvpm": "JVPM-90017",
+      "grupo": "Grupo 2",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1017",
+      "tcaUsuario": "DEMO117",
+      "placa": "P100629",
+      "espacio": null
+    },
+    {
+      "id": 19,
+      "nombre": "OSCAR CORTEZ MELENDEZ",
+      "correo": "oscar.cortez@demo-clinica.sv",
+      "jvpm": "JVPM-90018",
+      "grupo": "Grupo 2",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1018",
+      "tcaUsuario": "DEMO118",
+      "placa": "P100666",
+      "espacio": null
+    },
+    {
+      "id": 20,
+      "nombre": "MONSERRAT RECINOS BARAHONA",
+      "correo": "monserrat.recinos@demo-clinica.sv",
+      "jvpm": "JVPM-90019",
+      "grupo": "Grupo 2",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1019",
+      "tcaUsuario": "DEMO119",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 21,
+      "nombre": "ABIGAIL CAMPOS DURAN",
+      "correo": "abigail.campos@demo-clinica.sv",
+      "jvpm": "JVPM-90020",
+      "grupo": "Grupo 2",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1020",
+      "tcaUsuario": "DEMO120",
+      "placa": "P100740",
+      "espacio": null
+    },
+    {
+      "id": 22,
+      "nombre": "MARCOS CALDERON VASQUEZ",
+      "correo": "marcos.calderon@demo-clinica.sv",
+      "jvpm": "JVPM-90021",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1021",
+      "tcaUsuario": "DEMO121",
+      "placa": "P100777",
+      "espacio": null
+    },
+    {
+      "id": 23,
+      "nombre": "RAFAEL RAFAEL LOPEZ MEJIA",
+      "correo": "rafael.lopez@demo-clinica.sv",
+      "jvpm": "JVPM-90022",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1022",
+      "tcaUsuario": "DEMO122",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 24,
+      "nombre": "DANIELA OSORIO BARAHONA",
+      "correo": "daniela.osorio@demo-clinica.sv",
+      "jvpm": "JVPM-90023",
+      "grupo": "Grupo 2",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1023",
+      "tcaUsuario": "DEMO123",
+      "placa": "P100851",
+      "espacio": null
+    },
+    {
+      "id": 25,
+      "nombre": "LILIANA CRUZ FLORES",
+      "correo": "liliana.cruz@demo-clinica.sv",
+      "jvpm": "JVPM-90024",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1024",
+      "tcaUsuario": "DEMO124",
+      "placa": "P100888",
+      "espacio": null
+    },
+    {
+      "id": 26,
+      "nombre": "JOSE PAOLA FUENTES MELENDEZ",
+      "correo": "jose.fuentes@demo-clinica.sv",
+      "jvpm": "JVPM-90025",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1025",
+      "tcaUsuario": "DEMO125",
+      "placa": "P100925",
+      "espacio": null
+    },
+    {
+      "id": 27,
+      "nombre": "RAQUEL JENNIFER NOLASCO AYALA",
+      "correo": "raquel.nolasco@demo-clinica.sv",
+      "jvpm": "JVPM-90026",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1026",
+      "tcaUsuario": "DEMO126",
+      "placa": "P100962",
+      "espacio": null
+    },
+    {
+      "id": 28,
+      "nombre": "DIANA LUIS VENTURA CAMPOS",
+      "correo": "diana.ventura@demo-clinica.sv",
+      "jvpm": "JVPM-90027",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1027",
+      "tcaUsuario": "DEMO127",
+      "placa": "P100999",
+      "espacio": null
+    },
+    {
+      "id": 29,
+      "nombre": "NELSON LUCIA DURAN LINARES",
+      "correo": "nelson.duran@demo-clinica.sv",
+      "jvpm": "JVPM-90028",
+      "grupo": "Grupo 2",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1028",
+      "tcaUsuario": "DEMO128",
+      "placa": "P101036",
+      "espacio": null
+    },
+    {
+      "id": 30,
+      "nombre": "ANA ELENA ORTIZ LARA",
+      "correo": "ana.ortiz@demo-clinica.sv",
+      "jvpm": "JVPM-90029",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1029",
+      "tcaUsuario": "DEMO129",
+      "placa": "P101073",
+      "espacio": null
+    },
+    {
+      "id": 31,
+      "nombre": "ROBERTO CLAUDIA ORTIZ PALACIOS",
+      "correo": "roberto.ortiz@demo-clinica.sv",
+      "jvpm": "JVPM-90030",
+      "grupo": "Grupo 2",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1030",
+      "tcaUsuario": "DEMO130",
+      "placa": "P101110",
+      "espacio": null
+    },
+    {
+      "id": 32,
+      "nombre": "ESTEBAN BENITEZ GUEVARA",
+      "correo": "esteban.benitez@demo-clinica.sv",
+      "jvpm": "JVPM-90031",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1031",
+      "tcaUsuario": "DEMO131",
+      "placa": "P101147",
+      "espacio": null
+    },
+    {
+      "id": 33,
+      "nombre": "JAVIER MOLINA GUARDADO",
+      "correo": "javier.molina@demo-clinica.sv",
+      "jvpm": "JVPM-90032",
+      "grupo": "Grupo 2",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1032",
+      "tcaUsuario": "DEMO132",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 34,
+      "nombre": "ABIGAIL DURAN MARROQUIN",
+      "correo": "abigail.duran@demo-clinica.sv",
+      "jvpm": "JVPM-90033",
+      "grupo": "Grupo 2",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1033",
+      "tcaUsuario": "DEMO133",
+      "placa": "P101221",
+      "espacio": null
+    },
+    {
+      "id": 35,
+      "nombre": "ANDRES ORTIZ LOPEZ",
+      "correo": "andres.ortiz@demo-clinica.sv",
+      "jvpm": "JVPM-90034",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1034",
+      "tcaUsuario": "DEMO134",
+      "placa": "P101258",
+      "espacio": null
+    },
+    {
+      "id": 36,
+      "nombre": "ALEJANDRO MOLINA MIRANDA",
+      "correo": "alejandro.molina@demo-clinica.sv",
+      "jvpm": "JVPM-90035",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1035",
+      "tcaUsuario": "DEMO135",
+      "placa": "P101295",
+      "espacio": null
+    },
+    {
+      "id": 37,
+      "nombre": "ESTEBAN GABRIELA BARAHONA CRUZ",
+      "correo": "esteban.barahona@demo-clinica.sv",
+      "jvpm": "JVPM-90036",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1036",
+      "tcaUsuario": "DEMO136",
+      "placa": "P101332",
+      "espacio": null
+    },
+    {
+      "id": 38,
+      "nombre": "DIANA ROSALES LEMUS",
+      "correo": "diana.rosales@demo-clinica.sv",
+      "jvpm": "JVPM-90037",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1037",
+      "tcaUsuario": "DEMO137",
+      "placa": "P101369",
+      "espacio": null
+    },
+    {
+      "id": 39,
+      "nombre": "ERNESTO GOMEZ FUENTES",
+      "correo": "ernesto.gomez@demo-clinica.sv",
+      "jvpm": "JVPM-90038",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1038",
+      "tcaUsuario": "DEMO138",
+      "placa": "P101406",
+      "espacio": null
+    },
+    {
+      "id": 40,
+      "nombre": "RODRIGO INGRID MOLINA GUEVARA",
+      "correo": "rodrigo.molina@demo-clinica.sv",
+      "jvpm": "JVPM-90039",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1039",
+      "tcaUsuario": "DEMO139",
+      "placa": "P101443",
+      "espacio": null
+    },
+    {
+      "id": 41,
+      "nombre": "VALERIA WALTER JUAREZ RECINOS",
+      "correo": "valeria.juarez@demo-clinica.sv",
+      "jvpm": "JVPM-90040",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1040",
+      "tcaUsuario": "DEMO140",
+      "placa": "P101480",
+      "espacio": null
+    },
+    {
+      "id": 42,
+      "nombre": "SOFIA CAMPOS ESCOBAR",
+      "correo": "sofia.campos@demo-clinica.sv",
+      "jvpm": "JVPM-90041",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1041",
+      "tcaUsuario": "DEMO141",
+      "placa": "P101517",
+      "espacio": null
+    },
+    {
+      "id": 43,
+      "nombre": "DIEGO MANUEL RAMOS ROMERO",
+      "correo": "diego.ramos@demo-clinica.sv",
+      "jvpm": "JVPM-90042",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1042",
+      "tcaUsuario": "DEMO142",
+      "placa": "P101554",
+      "espacio": null
+    },
+    {
+      "id": 44,
+      "nombre": "JULIO RIVAS IRAHETA",
+      "correo": "julio.rivas@demo-clinica.sv",
+      "jvpm": "JVPM-90043",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1043",
+      "tcaUsuario": "DEMO143",
+      "placa": "P101591",
+      "espacio": null
+    },
+    {
+      "id": 45,
+      "nombre": "JULIO GUEVARA VALLE",
+      "correo": "julio.guevara@demo-clinica.sv",
+      "jvpm": "JVPM-90044",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1044",
+      "tcaUsuario": "DEMO144",
+      "placa": "P101628",
+      "espacio": null
+    },
+    {
+      "id": 46,
+      "nombre": "CLAUDIA SOFIA ESTRADA VENTURA",
+      "correo": "claudia.estrada@demo-clinica.sv",
+      "jvpm": "JVPM-90045",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1045",
+      "tcaUsuario": "DEMO145",
+      "placa": "P101665",
+      "espacio": null
+    },
+    {
+      "id": 47,
+      "nombre": "FERNANDO AREVALO TORRES",
+      "correo": "fernando.arevalo@demo-clinica.sv",
+      "jvpm": "JVPM-90046",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1046",
+      "tcaUsuario": "DEMO146",
+      "placa": "P101702",
+      "espacio": null
+    },
+    {
+      "id": 48,
+      "nombre": "TERESA SANDOVAL PINEDA",
+      "correo": "teresa.sandoval@demo-clinica.sv",
+      "jvpm": "JVPM-90047",
+      "grupo": "Grupo 2",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1047",
+      "tcaUsuario": "DEMO147",
+      "placa": "P101739",
+      "espacio": null
+    },
+    {
+      "id": 49,
+      "nombre": "MARIO UMAÑA BONILLA",
+      "correo": "mario.umana@demo-clinica.sv",
+      "jvpm": "JVPM-90048",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1048",
+      "tcaUsuario": "DEMO148",
+      "placa": "P101776",
+      "espacio": null
+    },
+    {
+      "id": 50,
+      "nombre": "RAFAEL CARLOS SOLIS GUARDADO",
+      "correo": "rafael.solis@demo-clinica.sv",
+      "jvpm": "JVPM-90049",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1049",
+      "tcaUsuario": "DEMO149",
+      "placa": "P101813",
+      "espacio": null
+    },
+    {
+      "id": 51,
+      "nombre": "KEVIN QUINTANILLA MIRANDA",
+      "correo": "kevin.quintanilla@demo-clinica.sv",
+      "jvpm": "JVPM-90050",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1050",
+      "tcaUsuario": "DEMO150",
+      "placa": "P101850",
+      "espacio": null
+    },
+    {
+      "id": 52,
+      "nombre": "ANDREA DURAN RIVAS",
+      "correo": "andrea.duran@demo-clinica.sv",
+      "jvpm": "JVPM-90051",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1051",
+      "tcaUsuario": "DEMO151",
+      "placa": "P101887",
+      "espacio": null
+    },
+    {
+      "id": 53,
+      "nombre": "FERNANDO CORTEZ CASTRO",
+      "correo": "fernando.cortez@demo-clinica.sv",
+      "jvpm": "JVPM-90052",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1052",
+      "tcaUsuario": "DEMO152",
+      "placa": "P101924",
+      "espacio": null
+    },
+    {
+      "id": 54,
+      "nombre": "RODRIGO QUINTANILLA UMAÑA",
+      "correo": "rodrigo.quintanilla@demo-clinica.sv",
+      "jvpm": "JVPM-90053",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1053",
+      "tcaUsuario": "DEMO153",
+      "placa": "P101961",
+      "espacio": null
+    },
+    {
+      "id": 55,
+      "nombre": "FERNANDO RECINOS VALLE",
+      "correo": "fernando.recinos@demo-clinica.sv",
+      "jvpm": "JVPM-90054",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1054",
+      "tcaUsuario": "DEMO154",
+      "placa": "P101998",
+      "espacio": null
+    },
+    {
+      "id": 56,
+      "nombre": "LUCIA TORRES TOBAR",
+      "correo": "lucia.torres@demo-clinica.sv",
+      "jvpm": "JVPM-90055",
+      "grupo": "Grupo 2",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1055",
+      "tcaUsuario": "DEMO155",
+      "placa": "P102035",
+      "espacio": null
+    },
+    {
+      "id": 57,
+      "nombre": "VERONICA SORTO SORTO",
+      "correo": "veronica.sorto@demo-clinica.sv",
+      "jvpm": "JVPM-90056",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1056",
+      "tcaUsuario": "DEMO156",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 58,
+      "nombre": "VERONICA MARIO RAMOS SORTO",
+      "correo": "veronica.ramos@demo-clinica.sv",
+      "jvpm": "JVPM-90057",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1057",
+      "tcaUsuario": "DEMO157",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 59,
+      "nombre": "JOSE VENTURA AGUILAR",
+      "correo": "jose.ventura@demo-clinica.sv",
+      "jvpm": "JVPM-90058",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1058",
+      "tcaUsuario": "DEMO158",
+      "placa": "P102146",
+      "espacio": null
+    },
+    {
+      "id": 60,
+      "nombre": "EDUARDO ROMERO MARROQUIN",
+      "correo": "eduardo.romero@demo-clinica.sv",
+      "jvpm": "JVPM-90059",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1059",
+      "tcaUsuario": "DEMO159",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 61,
+      "nombre": "CLAUDIA JUAREZ MOLINA",
+      "correo": "claudia.juarez@demo-clinica.sv",
+      "jvpm": "JVPM-90060",
+      "grupo": "Grupo 2",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1060",
+      "tcaUsuario": "DEMO160",
+      "placa": "P102220",
+      "espacio": null
+    },
+    {
+      "id": 62,
+      "nombre": "ESTEBAN DURAN FLORES",
+      "correo": "esteban.duran@demo-clinica.sv",
+      "jvpm": "JVPM-90061",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1061",
+      "tcaUsuario": "DEMO161",
+      "placa": "P102257",
+      "espacio": null
+    },
+    {
+      "id": 63,
+      "nombre": "ERNESTO OSORIO AREVALO",
+      "correo": "ernesto.osorio@demo-clinica.sv",
+      "jvpm": "JVPM-90062",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1062",
+      "tcaUsuario": "DEMO162",
+      "placa": "P102294",
+      "espacio": null
+    },
+    {
+      "id": 64,
+      "nombre": "LUIS BONILLA TOBAR",
+      "correo": "luis.bonilla@demo-clinica.sv",
+      "jvpm": "JVPM-90063",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1063",
+      "tcaUsuario": "DEMO163",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 65,
+      "nombre": "DIANA BONILLA CRUZ",
+      "correo": "diana.bonilla@demo-clinica.sv",
+      "jvpm": "JVPM-90064",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1064",
+      "tcaUsuario": "DEMO164",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 66,
+      "nombre": "ROCIO HENRIQUEZ ORELLANA",
+      "correo": "rocio.henriquez@demo-clinica.sv",
+      "jvpm": "JVPM-90065",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1065",
+      "tcaUsuario": "DEMO165",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 67,
+      "nombre": "ERNESTO MARIA RAMOS AGUILAR",
+      "correo": "ernesto.ramos@demo-clinica.sv",
+      "jvpm": "JVPM-90066",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1066",
+      "tcaUsuario": "DEMO166",
+      "placa": "P102442",
+      "espacio": null
+    },
+    {
+      "id": 68,
+      "nombre": "DANIELA GUARDADO ALVARADO",
+      "correo": "daniela.guardado@demo-clinica.sv",
+      "jvpm": "JVPM-90067",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1067",
+      "tcaUsuario": "DEMO167",
+      "placa": "P102479",
+      "espacio": null
+    },
+    {
+      "id": 69,
+      "nombre": "DIANA CALDERON GOMEZ",
+      "correo": "diana.quintanilla@demo-clinica.sv",
+      "jvpm": "JVPM-90068",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1068",
+      "tcaUsuario": "DEMO168",
+      "placa": "P102516",
+      "espacio": null
+    },
+    {
+      "id": 70,
+      "nombre": "DANIELA TOBAR FLORES",
+      "correo": "daniela.tobar@demo-clinica.sv",
+      "jvpm": "JVPM-90069",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1069",
+      "tcaUsuario": "DEMO169",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 71,
+      "nombre": "GERARDO MELENDEZ SERRANO",
+      "correo": "gerardo.melendez@demo-clinica.sv",
+      "jvpm": "JVPM-90070",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1070",
+      "tcaUsuario": "DEMO170",
+      "placa": "P102590",
+      "espacio": null
+    },
+    {
+      "id": 72,
+      "nombre": "LILIANA NELSON ESTRADA UMAÑA",
+      "correo": "liliana.estrada@demo-clinica.sv",
+      "jvpm": "JVPM-90071",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1071",
+      "tcaUsuario": "DEMO171",
+      "placa": "P102627",
+      "espacio": null
+    },
+    {
+      "id": 73,
+      "nombre": "JULIO JULIO GOMEZ JUAREZ",
+      "correo": "julio.gomez@demo-clinica.sv",
+      "jvpm": "JVPM-90072",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1072",
+      "tcaUsuario": "DEMO172",
+      "placa": "P102664",
+      "espacio": null
+    },
+    {
+      "id": 74,
+      "nombre": "JENNIFER ANDRES ORELLANA PINEDA",
+      "correo": "jennifer.orellana@demo-clinica.sv",
+      "jvpm": "JVPM-90073",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1073",
+      "tcaUsuario": "DEMO173",
+      "placa": "P102701",
+      "espacio": null
+    },
+    {
+      "id": 75,
+      "nombre": "JOSE WENDY SANDOVAL VENTURA",
+      "correo": "jose.sandoval@demo-clinica.sv",
+      "jvpm": "JVPM-90074",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1074",
+      "tcaUsuario": "DEMO174",
+      "placa": "P102738",
+      "espacio": null
+    },
+    {
+      "id": 76,
+      "nombre": "VERONICA OSORIO VENTURA",
+      "correo": "veronica.osorio@demo-clinica.sv",
+      "jvpm": "JVPM-90075",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1075",
+      "tcaUsuario": "DEMO175",
+      "placa": "P102775",
+      "espacio": null
+    },
+    {
+      "id": 77,
+      "nombre": "NELSON VENTURA RIVAS",
+      "correo": "nelson.ventura@demo-clinica.sv",
+      "jvpm": "JVPM-90076",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1076",
+      "tcaUsuario": "DEMO176",
+      "placa": "P102812",
+      "espacio": null
+    },
+    {
+      "id": 78,
+      "nombre": "PABLO MIRANDA BONILLA",
+      "correo": "pablo.miranda@demo-clinica.sv",
+      "jvpm": "JVPM-90077",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1077",
+      "tcaUsuario": "DEMO177",
+      "placa": "P102849",
+      "espacio": null
+    },
+    {
+      "id": 79,
+      "nombre": "WALTER RIVAS BENITEZ",
+      "correo": "walter.rivas@demo-clinica.sv",
+      "jvpm": "JVPM-90078",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1078",
+      "tcaUsuario": "DEMO178",
+      "placa": "P102886",
+      "espacio": null
+    },
+    {
+      "id": 80,
+      "nombre": "ELENA ZAVALA LOPEZ",
+      "correo": "elena.zavala@demo-clinica.sv",
+      "jvpm": "JVPM-90079",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1079",
+      "tcaUsuario": "DEMO179",
+      "placa": "P102923",
+      "espacio": null
+    },
+    {
+      "id": 81,
+      "nombre": "RODRIGO OSORIO REYES",
+      "correo": "rodrigo.osorio@demo-clinica.sv",
+      "jvpm": "JVPM-90080",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1080",
+      "tcaUsuario": "DEMO180",
+      "placa": "P102960",
+      "espacio": null
+    },
+    {
+      "id": 82,
+      "nombre": "ANA WENDY BARAHONA CAMPOS",
+      "correo": "ana.barahona@demo-clinica.sv",
+      "jvpm": "JVPM-90081",
+      "grupo": "Grupo 1",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1081",
+      "tcaUsuario": "DEMO181",
+      "placa": "P102997",
+      "espacio": null
+    },
+    {
+      "id": 83,
+      "nombre": "LUCIA ESTRADA NAVARRO",
+      "correo": "lucia.estrada@demo-clinica.sv",
+      "jvpm": "JVPM-90082",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1082",
+      "tcaUsuario": "DEMO182",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 84,
+      "nombre": "SILVIA ORTIZ AYALA",
+      "correo": "silvia.ortiz@demo-clinica.sv",
+      "jvpm": "JVPM-90083",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1083",
+      "tcaUsuario": "DEMO183",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 85,
+      "nombre": "JENNIFER BARAHONA VASQUEZ",
+      "correo": "jennifer.barahona@demo-clinica.sv",
+      "jvpm": "JVPM-90084",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1084",
+      "tcaUsuario": "DEMO184",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 86,
+      "nombre": "RENE ROSALES ESCOBAR",
+      "correo": "rene.rosales@demo-clinica.sv",
+      "jvpm": "JVPM-90085",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1085",
+      "tcaUsuario": "DEMO185",
+      "placa": "P103145",
+      "espacio": null
+    },
+    {
+      "id": 87,
+      "nombre": "JAVIER ANA UMAÑA CALDERON",
+      "correo": "javier.umana@demo-clinica.sv",
+      "jvpm": "JVPM-90086",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1086",
+      "tcaUsuario": "DEMO186",
+      "placa": "P103182",
+      "espacio": null
+    },
+    {
+      "id": 88,
+      "nombre": "MANUEL VENTURA PORTILLO",
+      "correo": "manuel.ventura@demo-clinica.sv",
+      "jvpm": "JVPM-90087",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1087",
+      "tcaUsuario": "DEMO187",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 89,
+      "nombre": "MONSERRAT BARAHONA LEMUS",
+      "correo": "monserrat.barahona@demo-clinica.sv",
+      "jvpm": "JVPM-90088",
+      "grupo": "Grupo 1",
+      "tipo": "Planilla",
+      "horario": "07:00 AM - 12:00 PM",
+      "telefono": "7000-1088",
+      "tcaUsuario": "DEMO188",
+      "placa": "P103256",
+      "espacio": null
+    },
+    {
+      "id": 90,
+      "nombre": "RODRIGO QUINTANILLA SALAZAR",
+      "correo": "rodrigo.quintanilla@demo-clinica.sv",
+      "jvpm": "JVPM-90089",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1089",
+      "tcaUsuario": "DEMO189",
+      "placa": "P103293",
+      "espacio": null
+    },
+    {
+      "id": 91,
+      "nombre": "INGRID SALAZAR ORELLANA",
+      "correo": "ingrid.salazar@demo-clinica.sv",
+      "jvpm": "JVPM-90090",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1090",
+      "tcaUsuario": "DEMO190",
+      "placa": "P103330",
+      "espacio": null
+    },
+    {
+      "id": 92,
+      "nombre": "MARCOS ANDRES GOMEZ VENTURA",
+      "correo": "marcos.gomez@demo-clinica.sv",
+      "jvpm": "JVPM-90091",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1091",
+      "tcaUsuario": "DEMO191",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 93,
+      "nombre": "TERESA ZAVALA TOBAR",
+      "correo": "teresa.zavala@demo-clinica.sv",
+      "jvpm": "JVPM-90092",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1092",
+      "tcaUsuario": "DEMO192",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 94,
+      "nombre": "INGRID AGUILAR NAVARRO",
+      "correo": "ingrid.aguilar@demo-clinica.sv",
+      "jvpm": "JVPM-90093",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1093",
+      "tcaUsuario": "DEMO193",
+      "placa": "P103441",
+      "espacio": null
+    },
+    {
+      "id": 95,
+      "nombre": "GERARDO ZAVALA ZAVALA",
+      "correo": "gerardo.zavala@demo-clinica.sv",
+      "jvpm": "JVPM-90094",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1094",
+      "tcaUsuario": "DEMO194",
+      "placa": "P103478",
+      "espacio": null
+    },
+    {
+      "id": 96,
+      "nombre": "RENE BARAHONA HENRIQUEZ",
+      "correo": "rene.barahona@demo-clinica.sv",
+      "jvpm": "JVPM-90095",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1095",
+      "tcaUsuario": "DEMO195",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 97,
+      "nombre": "MANUEL ALEJANDRO VENTURA LEMUS",
+      "correo": "manuel.ventura@demo-clinica.sv",
+      "jvpm": "JVPM-90096",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1096",
+      "tcaUsuario": "DEMO196",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 98,
+      "nombre": "JULIO HECTOR LINARES LEMUS",
+      "correo": "julio.linares@demo-clinica.sv",
+      "jvpm": "JVPM-90097",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1097",
+      "tcaUsuario": "DEMO197",
+      "placa": "P103589",
+      "espacio": null
+    },
+    {
+      "id": 99,
+      "nombre": "LUCIA AREVALO FLORES",
+      "correo": "lucia.arevalo@demo-clinica.sv",
+      "jvpm": "JVPM-90098",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1098",
+      "tcaUsuario": "DEMO198",
+      "placa": "P103626",
+      "espacio": null
+    },
+    {
+      "id": 100,
+      "nombre": "RAQUEL JUAREZ ORTIZ",
+      "correo": "raquel.juarez@demo-clinica.sv",
+      "jvpm": "JVPM-90099",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1099",
+      "tcaUsuario": "DEMO199",
+      "placa": "P103663",
+      "espacio": null
+    },
+    {
+      "id": 101,
+      "nombre": "RENE VALLE AGUILAR",
+      "correo": "rene.valle@demo-clinica.sv",
+      "jvpm": "JVPM-90100",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1100",
+      "tcaUsuario": "DEMO200",
+      "placa": "P103700",
+      "espacio": null
+    },
+    {
+      "id": 102,
+      "nombre": "XIMENA FERNANDO QUINTANILLA RIVAS",
+      "correo": "ximena.quintanilla@demo-clinica.sv",
+      "jvpm": "JVPM-90101",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1101",
+      "tcaUsuario": "DEMO201",
+      "placa": "P103737",
+      "espacio": null
+    },
+    {
+      "id": 103,
+      "nombre": "KEVIN TOBAR RECINOS",
+      "correo": "kevin.tobar@demo-clinica.sv",
+      "jvpm": "JVPM-90102",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1102",
+      "tcaUsuario": "DEMO202",
+      "placa": "P103774",
+      "espacio": null
+    },
+    {
+      "id": 104,
+      "nombre": "LUCIA LUIS RAMOS NAVARRO",
+      "correo": "lucia.ramos@demo-clinica.sv",
+      "jvpm": "JVPM-90103",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1103",
+      "tcaUsuario": "DEMO203",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 105,
+      "nombre": "LUIS MARIA CAMPOS ALVARADO",
+      "correo": "luis.campos@demo-clinica.sv",
+      "jvpm": "JVPM-90104",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1104",
+      "tcaUsuario": "DEMO204",
+      "placa": "P103848",
+      "espacio": null
+    },
+    {
+      "id": 106,
+      "nombre": "DIANA CORTEZ LOPEZ",
+      "correo": "diana.cortez@demo-clinica.sv",
+      "jvpm": "JVPM-90105",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1105",
+      "tcaUsuario": "DEMO205",
+      "placa": "P103885",
+      "espacio": null
+    },
+    {
+      "id": 107,
+      "nombre": "EDUARDO ORELLANA RAMOS",
+      "correo": "eduardo.orellana@demo-clinica.sv",
+      "jvpm": "JVPM-90106",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1106",
+      "tcaUsuario": "DEMO206",
+      "placa": "P103922",
+      "espacio": null
+    },
+    {
+      "id": 108,
+      "nombre": "NELSON GUARDADO PINEDA",
+      "correo": "nelson.guardado@demo-clinica.sv",
+      "jvpm": "JVPM-90107",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1107",
+      "tcaUsuario": "DEMO207",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 109,
+      "nombre": "VALERIA ANDREA ROSALES GUARDADO",
+      "correo": "valeria.rosales@demo-clinica.sv",
+      "jvpm": "JVPM-90108",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1108",
+      "tcaUsuario": "DEMO208",
+      "placa": "P103996",
+      "espacio": null
+    },
+    {
+      "id": 110,
+      "nombre": "NELSON SORTO CAMPOS",
+      "correo": "nelson.sorto@demo-clinica.sv",
+      "jvpm": "JVPM-90109",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1109",
+      "tcaUsuario": "DEMO209",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 111,
+      "nombre": "MARIA LEMUS MARROQUIN",
+      "correo": "maria.lemus@demo-clinica.sv",
+      "jvpm": "JVPM-90110",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1110",
+      "tcaUsuario": "DEMO210",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 112,
+      "nombre": "DANIEL FLORES NAVARRO",
+      "correo": "daniel.flores@demo-clinica.sv",
+      "jvpm": "JVPM-90111",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1111",
+      "tcaUsuario": "DEMO211",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 113,
+      "nombre": "SOFIA TOBAR MEJIA",
+      "correo": "sofia.tobar@demo-clinica.sv",
+      "jvpm": "JVPM-90112",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1112",
+      "tcaUsuario": "DEMO212",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 114,
+      "nombre": "EDUARDO WALTER BONILLA ESTRADA",
+      "correo": "eduardo.bonilla@demo-clinica.sv",
+      "jvpm": "JVPM-90113",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1113",
+      "tcaUsuario": "DEMO213",
+      "placa": "P104181",
+      "espacio": null
+    },
+    {
+      "id": 115,
+      "nombre": "SOFIA CALDERON CORTEZ",
+      "correo": "sofia.calderon@demo-clinica.sv",
+      "jvpm": "JVPM-90114",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1114",
+      "tcaUsuario": "DEMO214",
+      "placa": "P104218",
+      "espacio": null
+    },
+    {
+      "id": 116,
+      "nombre": "WENDY SOFIA MIRANDA GOMEZ",
+      "correo": "wendy.miranda@demo-clinica.sv",
+      "jvpm": "JVPM-90115",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1115",
+      "tcaUsuario": "DEMO215",
+      "placa": "P104255",
+      "espacio": null
+    },
+    {
+      "id": 117,
+      "nombre": "FATIMA SOFIA RIVAS BONILLA",
+      "correo": "fatima.rivas@demo-clinica.sv",
+      "jvpm": "JVPM-90116",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1116",
+      "tcaUsuario": "DEMO216",
+      "placa": "P104292",
+      "espacio": null
+    },
+    {
+      "id": 118,
+      "nombre": "CARLOS NATALIA LEMUS QUINTANILLA",
+      "correo": "carlos.lemus@demo-clinica.sv",
+      "jvpm": "JVPM-90117",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1117",
+      "tcaUsuario": "DEMO217",
+      "placa": "P104329",
+      "espacio": null
+    },
+    {
+      "id": 119,
+      "nombre": "CARMEN UMAÑA TORRES",
+      "correo": "carmen.umana@demo-clinica.sv",
+      "jvpm": "JVPM-90118",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1118",
+      "tcaUsuario": "DEMO218",
+      "placa": "P104366",
+      "espacio": null
+    },
+    {
+      "id": 120,
+      "nombre": "MANUEL PABLO LINARES BENITEZ",
+      "correo": "manuel.linares@demo-clinica.sv",
+      "jvpm": "JVPM-90119",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1119",
+      "tcaUsuario": "DEMO219",
+      "placa": "P104403",
+      "espacio": null
+    },
+    {
+      "id": 121,
+      "nombre": "ROBERTO HECTOR CAMPOS NAVARRO",
+      "correo": "roberto.campos@demo-clinica.sv",
+      "jvpm": "JVPM-90120",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1120",
+      "tcaUsuario": "DEMO220",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 122,
+      "nombre": "NELSON REYES PORTILLO",
+      "correo": "nelson.reyes@demo-clinica.sv",
+      "jvpm": "JVPM-90121",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1121",
+      "tcaUsuario": "DEMO221",
+      "placa": "P104477",
+      "espacio": null
+    },
+    {
+      "id": 123,
+      "nombre": "MARCOS MEJIA MEJIA",
+      "correo": "marcos.mejia@demo-clinica.sv",
+      "jvpm": "JVPM-90122",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1122",
+      "tcaUsuario": "DEMO222",
+      "placa": "P104514",
+      "espacio": null
+    },
+    {
+      "id": 124,
+      "nombre": "DANIELA SALAZAR VASQUEZ",
+      "correo": "daniela.salazar@demo-clinica.sv",
+      "jvpm": "JVPM-90123",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1123",
+      "tcaUsuario": "DEMO223",
+      "placa": "P104551",
+      "espacio": null
+    },
+    {
+      "id": 125,
+      "nombre": "SILVIA LEMUS NOLASCO",
+      "correo": "silvia.lemus@demo-clinica.sv",
+      "jvpm": "JVPM-90124",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1124",
+      "tcaUsuario": "DEMO224",
+      "placa": "P104588",
+      "espacio": null
+    },
+    {
+      "id": 126,
+      "nombre": "EDUARDO ANDRES MOLINA CASTRO",
+      "correo": "eduardo.molina@demo-clinica.sv",
+      "jvpm": "JVPM-90125",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1125",
+      "tcaUsuario": "DEMO225",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 127,
+      "nombre": "NATALIA CRUZ LOPEZ",
+      "correo": "natalia.cruz@demo-clinica.sv",
+      "jvpm": "JVPM-90126",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1126",
+      "tcaUsuario": "DEMO226",
+      "placa": "P104662",
+      "espacio": null
+    },
+    {
+      "id": 128,
+      "nombre": "LILIANA MELENDEZ ESTRADA",
+      "correo": "liliana.melendez@demo-clinica.sv",
+      "jvpm": "JVPM-90127",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1127",
+      "tcaUsuario": "DEMO227",
+      "placa": "P104699",
+      "espacio": null
+    },
+    {
+      "id": 129,
+      "nombre": "OSCAR KEVIN GUARDADO ROMERO",
+      "correo": "oscar.guardado@demo-clinica.sv",
+      "jvpm": "JVPM-90128",
+      "grupo": "Grupo 3",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1128",
+      "tcaUsuario": "DEMO228",
+      "placa": "P104736",
+      "espacio": null
+    },
+    {
+      "id": 130,
+      "nombre": "VERONICA ROCIO LEMUS RAMOS",
+      "correo": "veronica.lemus@demo-clinica.sv",
+      "jvpm": "JVPM-90129",
+      "grupo": "Grupo General",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "",
+      "tcaUsuario": "",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 131,
+      "nombre": "ELENA TERESA ROMERO LOPEZ",
+      "correo": "elena.romero@demo-clinica.sv",
+      "jvpm": "JVPM-90130",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1130",
+      "tcaUsuario": "DEMO230",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 132,
+      "nombre": "JAVIER AGUILAR HENRIQUEZ",
+      "correo": "javier.aguilar@demo-clinica.sv",
+      "jvpm": "JVPM-90131",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1131",
+      "tcaUsuario": "DEMO231",
+      "placa": "P104847",
+      "espacio": null
+    },
+    {
+      "id": 133,
+      "nombre": "PATRICIA ORELLANA GUARDADO",
+      "correo": "patricia.orellana@demo-clinica.sv",
+      "jvpm": "JVPM-90132",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1132",
+      "tcaUsuario": "DEMO232",
+      "placa": "P104884",
+      "espacio": null
+    },
+    {
+      "id": 134,
+      "nombre": "PATRICIA RICARDO GUARDADO CRUZ",
+      "correo": "patricia.guardado@demo-clinica.sv",
+      "jvpm": "JVPM-90133",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1133",
+      "tcaUsuario": "DEMO233",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 135,
+      "nombre": "FATIMA SOFIA ROSALES RAMOS",
+      "correo": "fatima.rosales@demo-clinica.sv",
+      "jvpm": "JVPM-90134",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1134",
+      "tcaUsuario": "DEMO234",
+      "placa": "P104958",
+      "espacio": null
+    },
+    {
+      "id": 136,
+      "nombre": "ESTEBAN GUEVARA UMAÑA",
+      "correo": "esteban.guevara@demo-clinica.sv",
+      "jvpm": "JVPM-90135",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1135",
+      "tcaUsuario": "DEMO235",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 137,
+      "nombre": "JOSE ANDRES MARROQUIN FLORES",
+      "correo": "jose.marroquin@demo-clinica.sv",
+      "jvpm": "JVPM-90136",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1136",
+      "tcaUsuario": "DEMO236",
+      "placa": "P105032",
+      "espacio": null
+    },
+    {
+      "id": 138,
+      "nombre": "GABRIELA MARIO CALDERON VENTURA",
+      "correo": "gabriela.calderon@demo-clinica.sv",
+      "jvpm": "JVPM-90137",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1137",
+      "tcaUsuario": "DEMO237",
+      "placa": "P105069",
+      "espacio": null
+    },
+    {
+      "id": 139,
+      "nombre": "VALERIA PALACIOS CAMPOS",
+      "correo": "valeria.palacios@demo-clinica.sv",
+      "jvpm": "JVPM-90138",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1138",
+      "tcaUsuario": "DEMO238",
+      "placa": "P105106",
+      "espacio": null
+    },
+    {
+      "id": 140,
+      "nombre": "RAFAEL GUARDADO VENTURA",
+      "correo": "rafael.guardado@demo-clinica.sv",
+      "jvpm": "JVPM-90139",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1139",
+      "tcaUsuario": "DEMO239",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 141,
+      "nombre": "DIANA RODRIGO CRUZ RAMOS",
+      "correo": "diana.cruz@demo-clinica.sv",
+      "jvpm": "JVPM-90140",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1140",
+      "tcaUsuario": "DEMO240",
+      "placa": "P105180",
+      "espacio": null
+    },
+    {
+      "id": 142,
+      "nombre": "DIANA MANUEL JUAREZ BONILLA",
+      "correo": "diana.juarez@demo-clinica.sv",
+      "jvpm": "JVPM-90141",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1141",
+      "tcaUsuario": "DEMO241",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 143,
+      "nombre": "ELENA CARLOS MEJIA ALVARADO",
+      "correo": "elena.mejia@demo-clinica.sv",
+      "jvpm": "JVPM-90142",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1142",
+      "tcaUsuario": "DEMO242",
+      "placa": "P105254",
+      "espacio": null
+    },
+    {
+      "id": 144,
+      "nombre": "LUCIA OSCAR NAVARRO AGUILAR",
+      "correo": "lucia.navarro@demo-clinica.sv",
+      "jvpm": "JVPM-90143",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1143",
+      "tcaUsuario": "DEMO243",
+      "placa": "P105291",
+      "espacio": null
+    },
+    {
+      "id": 145,
+      "nombre": "GERARDO BARAHONA HENRIQUEZ",
+      "correo": "gerardo.barahona@demo-clinica.sv",
+      "jvpm": "JVPM-90144",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1144",
+      "tcaUsuario": "DEMO244",
+      "placa": "P105328",
+      "espacio": null
+    },
+    {
+      "id": 146,
+      "nombre": "ERNESTO GUEVARA BENITEZ",
+      "correo": "ernesto.guevara@demo-clinica.sv",
+      "jvpm": "JVPM-90145",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1145",
+      "tcaUsuario": "DEMO245",
+      "placa": "P105365",
+      "espacio": null
+    },
+    {
+      "id": 147,
+      "nombre": "ELENA CARLOS IRAHETA IRAHETA",
+      "correo": "elena.iraheta@demo-clinica.sv",
+      "jvpm": "JVPM-90146",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1146",
+      "tcaUsuario": "DEMO246",
+      "placa": "P105402",
+      "espacio": null
+    },
+    {
+      "id": 148,
+      "nombre": "FATIMA ESTEBAN BENITEZ BARAHONA",
+      "correo": "fatima.benitez@demo-clinica.sv",
+      "jvpm": "JVPM-90147",
+      "grupo": "Grupo 2",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1147",
+      "tcaUsuario": "DEMO247",
+      "placa": "P105439",
+      "espacio": null
+    },
+    {
+      "id": 149,
+      "nombre": "INGRID QUINTANILLA PALACIOS",
+      "correo": "ingrid.quintanilla@demo-clinica.sv",
+      "jvpm": "JVPM-90148",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1148",
+      "tcaUsuario": "DEMO248",
+      "placa": "P105476",
+      "espacio": null
+    },
+    {
+      "id": 150,
+      "nombre": "JULIO MARCOS NAVARRO LINARES",
+      "correo": "julio.navarro@demo-clinica.sv",
+      "jvpm": "JVPM-90149",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1149",
+      "tcaUsuario": "DEMO249",
+      "placa": "P105513",
+      "espacio": null
+    },
+    {
+      "id": 151,
+      "nombre": "MARCOS JOSE JUAREZ BARAHONA",
+      "correo": "marcos.juarez@demo-clinica.sv",
+      "jvpm": "JVPM-90150",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1150",
+      "tcaUsuario": "DEMO250",
+      "placa": "P105550",
+      "espacio": null
+    },
+    {
+      "id": 152,
+      "nombre": "PABLO MANUEL TORRES RECINOS",
+      "correo": "pablo.torres@demo-clinica.sv",
+      "jvpm": "JVPM-90151",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1151",
+      "tcaUsuario": "DEMO251",
+      "placa": "P105587",
+      "espacio": null
+    },
+    {
+      "id": 153,
+      "nombre": "XIMENA MEJIA OSORIO",
+      "correo": "ximena.mejia@demo-clinica.sv",
+      "jvpm": "JVPM-90152",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1152",
+      "tcaUsuario": "DEMO252",
+      "placa": "P105624",
+      "espacio": null
+    },
+    {
+      "id": 154,
+      "nombre": "MARCOS INGRID CASTRO GUARDADO",
+      "correo": "marcos.castro@demo-clinica.sv",
+      "jvpm": "JVPM-90153",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1153",
+      "tcaUsuario": "DEMO253",
+      "placa": "P105661",
+      "espacio": null
+    },
+    {
+      "id": 155,
+      "nombre": "LUIS CARLOS SALAZAR LOPEZ",
+      "correo": "luis.salazar@demo-clinica.sv",
+      "jvpm": "JVPM-90154",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1154",
+      "tcaUsuario": "DEMO254",
+      "placa": "P105698",
+      "espacio": null
+    },
+    {
+      "id": 156,
+      "nombre": "RAFAEL PATRICIA ALVARADO SOLIS",
+      "correo": "rafael.alvarado@demo-clinica.sv",
+      "jvpm": "JVPM-90155",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1155",
+      "tcaUsuario": "DEMO255",
+      "placa": "P105735",
+      "espacio": null
+    },
+    {
+      "id": 157,
+      "nombre": "DIANA FLORES CASTRO",
+      "correo": "diana.flores@demo-clinica.sv",
+      "jvpm": "JVPM-90156",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1156",
+      "tcaUsuario": "DEMO256",
+      "placa": "P105772",
+      "espacio": null
+    },
+    {
+      "id": 158,
+      "nombre": "DIEGO ELENA TORRES ESCOBAR",
+      "correo": "diego.torres@demo-clinica.sv",
+      "jvpm": "JVPM-90157",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1157",
+      "tcaUsuario": "DEMO257",
+      "placa": "P105809",
+      "espacio": null
+    },
+    {
+      "id": 159,
+      "nombre": "MANUEL RENE SERRANO TORRES",
+      "correo": "manuel.serrano@demo-clinica.sv",
+      "jvpm": "JVPM-90158",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1158",
+      "tcaUsuario": "DEMO258",
+      "placa": "P105846",
+      "espacio": null
+    },
+    {
+      "id": 160,
+      "nombre": "VERONICA ANDREA FLORES SORTO",
+      "correo": "veronica.flores@demo-clinica.sv",
+      "jvpm": "JVPM-90159",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1159",
+      "tcaUsuario": "DEMO259",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 161,
+      "nombre": "OSCAR SOLIS ESCOBAR",
+      "correo": "oscar.solis@demo-clinica.sv",
+      "jvpm": "JVPM-90160",
+      "grupo": "Grupo 1",
+      "tipo": "Hibrido",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1160",
+      "tcaUsuario": "DEMO260",
+      "placa": "P105920",
+      "espacio": null
+    },
+    {
+      "id": 162,
+      "nombre": "ROCIO BENITEZ SORTO",
+      "correo": "rocio.benitez@demo-clinica.sv",
+      "jvpm": "JVPM-90161",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1161",
+      "tcaUsuario": "DEMO261",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 163,
+      "nombre": "JOSE JUAREZ LEMUS",
+      "correo": "jose.juarez@demo-clinica.sv",
+      "jvpm": "JVPM-90162",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1162",
+      "tcaUsuario": "DEMO262",
+      "placa": "P105994",
+      "espacio": null
+    },
+    {
+      "id": 164,
+      "nombre": "VICTOR BARAHONA AYALA",
+      "correo": "victor.barahona@demo-clinica.sv",
+      "jvpm": "JVPM-90163",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1163",
+      "tcaUsuario": "DEMO263",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 165,
+      "nombre": "PATRICIA ANA ZAVALA PORTILLO",
+      "correo": "patricia.zavala@demo-clinica.sv",
+      "jvpm": "JVPM-90164",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1164",
+      "tcaUsuario": "DEMO264",
+      "placa": "P106068",
+      "espacio": null
+    },
+    {
+      "id": 166,
+      "nombre": "GERARDO VALLE PALACIOS",
+      "correo": "gerardo.valle@demo-clinica.sv",
+      "jvpm": "JVPM-90165",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1165",
+      "tcaUsuario": "DEMO265",
+      "placa": "P106105",
+      "espacio": null
+    },
+    {
+      "id": 167,
+      "nombre": "OSCAR WENDY BENITEZ NOLASCO",
+      "correo": "oscar.benitez@demo-clinica.sv",
+      "jvpm": "JVPM-90166",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1166",
+      "tcaUsuario": "DEMO266",
+      "placa": "P106142",
+      "espacio": null
+    },
+    {
+      "id": 168,
+      "nombre": "LUCIA RAFAEL ESTRADA TORRES",
+      "correo": "lucia.estrada@demo-clinica.sv",
+      "jvpm": "JVPM-90167",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1167",
+      "tcaUsuario": "DEMO267",
+      "placa": "P106179",
+      "espacio": null
+    },
+    {
+      "id": 169,
+      "nombre": "DANIELA RAMOS ESCOBAR",
+      "correo": "daniela.ramos@demo-clinica.sv",
+      "jvpm": "JVPM-90168",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1168",
+      "tcaUsuario": "DEMO268",
+      "placa": "P106216",
+      "espacio": null
+    },
+    {
+      "id": 170,
+      "nombre": "TERESA ORELLANA BARAHONA",
+      "correo": "teresa.orellana@demo-clinica.sv",
+      "jvpm": "JVPM-90169",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1169",
+      "tcaUsuario": "DEMO269",
+      "placa": "P106253",
+      "espacio": null
+    },
+    {
+      "id": 171,
+      "nombre": "LUCIA RAQUEL JUAREZ ESCOBAR",
+      "correo": "lucia.juarez@demo-clinica.sv",
+      "jvpm": "JVPM-90170",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1170",
+      "tcaUsuario": "DEMO270",
+      "placa": "P106290",
+      "espacio": null
+    },
+    {
+      "id": 172,
+      "nombre": "SILVIA RECINOS FUENTES",
+      "correo": "silvia.recinos@demo-clinica.sv",
+      "jvpm": "JVPM-90171",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1171",
+      "tcaUsuario": "DEMO271",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 173,
+      "nombre": "NELSON ORELLANA FUENTES",
+      "correo": "nelson.orellana@demo-clinica.sv",
+      "jvpm": "JVPM-90172",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1172",
+      "tcaUsuario": "DEMO272",
+      "placa": "P106364",
+      "espacio": null
+    },
+    {
+      "id": 174,
+      "nombre": "ESTEBAN ROMERO ALVARADO",
+      "correo": "esteban.romero@demo-clinica.sv",
+      "jvpm": "JVPM-90173",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1173",
+      "tcaUsuario": "DEMO273",
+      "placa": "P106401",
+      "espacio": null
+    },
+    {
+      "id": 175,
+      "nombre": "RICARDO MIRANDA MOLINA",
+      "correo": "ricardo.miranda@demo-clinica.sv",
+      "jvpm": "JVPM-90174",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1174",
+      "tcaUsuario": "DEMO274",
+      "placa": "P106438",
+      "espacio": null
+    },
+    {
+      "id": 176,
+      "nombre": "ERNESTO RAQUEL CRUZ SALAZAR",
+      "correo": "ernesto.cruz@demo-clinica.sv",
+      "jvpm": "JVPM-90175",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1175",
+      "tcaUsuario": "DEMO275",
+      "placa": "P106475",
+      "espacio": null
+    },
+    {
+      "id": 177,
+      "nombre": "VERONICA RAQUEL AYALA MOLINA",
+      "correo": "veronica.ayala@demo-clinica.sv",
+      "jvpm": "JVPM-90176",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1176",
+      "tcaUsuario": "DEMO276",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 178,
+      "nombre": "BEATRIZ LARA CALDERON",
+      "correo": "beatriz.lara@demo-clinica.sv",
+      "jvpm": "JVPM-90177",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1177",
+      "tcaUsuario": "DEMO277",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 179,
+      "nombre": "JOSE MARCOS ESTRADA LOPEZ",
+      "correo": "jose.estrada@demo-clinica.sv",
+      "jvpm": "JVPM-90178",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1178",
+      "tcaUsuario": "DEMO278",
+      "placa": "P106586",
+      "espacio": null
+    },
+    {
+      "id": 180,
+      "nombre": "LILIANA ZAVALA REYES",
+      "correo": "liliana.zavala@demo-clinica.sv",
+      "jvpm": "JVPM-90179",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1179",
+      "tcaUsuario": "DEMO279",
+      "placa": "P106623",
+      "espacio": null
+    },
+    {
+      "id": 181,
+      "nombre": "LILIANA NELSON PORTILLO SERRANO",
+      "correo": "liliana.portillo@demo-clinica.sv",
+      "jvpm": "JVPM-90180",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1180",
+      "tcaUsuario": "DEMO280",
+      "placa": "P106660",
+      "espacio": null
+    },
+    {
+      "id": 182,
+      "nombre": "ANDREA WALTER OSORIO QUINTANILLA",
+      "correo": "andrea.osorio@demo-clinica.sv",
+      "jvpm": "JVPM-90181",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1181",
+      "tcaUsuario": "DEMO281",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 183,
+      "nombre": "ABIGAIL RAFAEL RIVAS BONILLA",
+      "correo": "abigail.rivas@demo-clinica.sv",
+      "jvpm": "JVPM-90182",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1182",
+      "tcaUsuario": "DEMO282",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 184,
+      "nombre": "XIMENA FERNANDO NOLASCO SALAZAR",
+      "correo": "ximena.nolasco@demo-clinica.sv",
+      "jvpm": "JVPM-90183",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1183",
+      "tcaUsuario": "DEMO283",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 185,
+      "nombre": "RENE JOSE CALDERON PORTILLO",
+      "correo": "rene.calderon@demo-clinica.sv",
+      "jvpm": "JVPM-90184",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1184",
+      "tcaUsuario": "DEMO284",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 186,
+      "nombre": "MARIO BEATRIZ ROSALES FUENTES",
+      "correo": "mario.rosales@demo-clinica.sv",
+      "jvpm": "JVPM-90185",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1185",
+      "tcaUsuario": "DEMO285",
+      "placa": "P106845",
+      "espacio": null
+    },
+    {
+      "id": 187,
+      "nombre": "BEATRIZ DANIELA NAVARRO VASQUEZ",
+      "correo": "beatriz.navarro@demo-clinica.sv",
+      "jvpm": "JVPM-90186",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1186",
+      "tcaUsuario": "DEMO286",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 188,
+      "nombre": "PAOLA CLAUDIA RAMOS CHAVEZ",
+      "correo": "paola.ramos@demo-clinica.sv",
+      "jvpm": "JVPM-90187",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1187",
+      "tcaUsuario": "DEMO287",
+      "placa": "P106919",
+      "espacio": null
+    },
+    {
+      "id": 189,
+      "nombre": "FATIMA ROSALES GUEVARA",
+      "correo": "fatima.rosales@demo-clinica.sv",
+      "jvpm": "JVPM-90188",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1188",
+      "tcaUsuario": "DEMO288",
+      "placa": "P106956",
+      "espacio": null
+    },
+    {
+      "id": 190,
+      "nombre": "OSCAR BARAHONA TORRES",
+      "correo": "oscar.barahona@demo-clinica.sv",
+      "jvpm": "JVPM-90189",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1189",
+      "tcaUsuario": "DEMO289",
+      "placa": "P106993",
+      "espacio": null
+    },
+    {
+      "id": 191,
+      "nombre": "ALEJANDRO VALLE SERRANO",
+      "correo": "alejandro.valle@demo-clinica.sv",
+      "jvpm": "JVPM-90190",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1190",
+      "tcaUsuario": "DEMO290",
+      "placa": "P107030",
+      "espacio": null
+    },
+    {
+      "id": 192,
+      "nombre": "WENDY PINEDA ALVARADO",
+      "correo": "wendy.pineda@demo-clinica.sv",
+      "jvpm": "JVPM-90191",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1191",
+      "tcaUsuario": "DEMO291",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 193,
+      "nombre": "DANIELA WENDY CHAVEZ AYALA",
+      "correo": "daniela.chavez@demo-clinica.sv",
+      "jvpm": "JVPM-90192",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "",
+      "tcaUsuario": "DEMO292",
+      "placa": "P107104",
+      "espacio": null
+    },
+    {
+      "id": 194,
+      "nombre": "RAQUEL SERRANO GUARDADO",
+      "correo": "raquel.serrano@demo-clinica.sv",
+      "jvpm": "JVPM-90193",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1193",
+      "tcaUsuario": "DEMO293",
+      "placa": "P107141",
+      "espacio": null
+    },
+    {
+      "id": 195,
+      "nombre": "DANIEL TERESA AREVALO SORTO",
+      "correo": "daniel.arevalo@demo-clinica.sv",
+      "jvpm": "JVPM-90194",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1194",
+      "tcaUsuario": "DEMO294",
+      "placa": "P107178",
+      "espacio": null
+    },
+    {
+      "id": 196,
+      "nombre": "ANA NAVARRO LEMUS",
+      "correo": "ana.navarro@demo-clinica.sv",
+      "jvpm": "JVPM-90195",
+      "grupo": "Grupo 2",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1195",
+      "tcaUsuario": "DEMO295",
+      "placa": "P107215",
+      "espacio": null
+    },
+    {
+      "id": 197,
+      "nombre": "SILVIA SERRANO CAMPOS",
+      "correo": "silvia.serrano@demo-clinica.sv",
+      "jvpm": "JVPM-90196",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1196",
+      "tcaUsuario": "DEMO296",
+      "placa": "P107252",
+      "espacio": null
+    },
+    {
+      "id": 198,
+      "nombre": "ROBERTO RODRIGO FUENTES CHAVEZ",
+      "correo": "roberto.fuentes@demo-clinica.sv",
+      "jvpm": "JVPM-90197",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1197",
+      "tcaUsuario": "DEMO297",
+      "placa": "P107289",
+      "espacio": null
+    },
+    {
+      "id": 199,
+      "nombre": "PABLO MIRANDA ROMERO",
+      "correo": "pablo.miranda@demo-clinica.sv",
+      "jvpm": "JVPM-90198",
+      "grupo": "Servicios Profesionales",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "7000-1198",
+      "tcaUsuario": "DEMO298",
+      "placa": "P107326",
+      "espacio": null
+    },
+    {
+      "id": 200,
+      "nombre": "EDUARDO PATRICIA MEJIA MOLINA",
+      "correo": "",
+      "jvpm": "JVPM-90199",
+      "grupo": "Grupo General",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "",
+      "tcaUsuario": "",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 201,
+      "nombre": "MAURICIO DIEGO LINARES ALVARADO",
+      "correo": "",
+      "jvpm": "JVPM-90200",
+      "grupo": "Grupo General",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "",
+      "tcaUsuario": "",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 202,
+      "nombre": "JOSE KEVIN SOLIS ALVARADO",
+      "correo": "",
+      "jvpm": "JVPM-90201",
+      "grupo": "Grupo General",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "",
+      "tcaUsuario": "",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 203,
+      "nombre": "RENE INGRID TOBAR LEMUS",
+      "correo": "",
+      "jvpm": "JVPM-90202",
+      "grupo": "Grupo General",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "",
+      "tcaUsuario": "",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 204,
+      "nombre": "JAVIER REYES DURAN",
+      "correo": "",
+      "jvpm": "JVPM-90203",
+      "grupo": "Grupo General",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "",
+      "tcaUsuario": "",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 205,
+      "nombre": "MANUEL PALACIOS LOPEZ",
+      "correo": "",
+      "jvpm": "JVPM-90204",
+      "grupo": "Grupo General",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "",
+      "tcaUsuario": "",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 206,
+      "nombre": "MONSERRAT CHAVEZ PINEDA",
+      "correo": "",
+      "jvpm": "JVPM-90205",
+      "grupo": "Grupo General",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "",
+      "tcaUsuario": "",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 207,
+      "nombre": "MAURICIO ESCOBAR LARA",
+      "correo": "",
+      "jvpm": "JVPM-90206",
+      "grupo": "Grupo General",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "",
+      "tcaUsuario": "",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 208,
+      "nombre": "LUCIA MARROQUIN MOLINA",
+      "correo": "",
+      "jvpm": "JVPM-90207",
+      "grupo": "Grupo General",
+      "tipo": "Planilla",
+      "horario": "Turno Rotativo",
+      "telefono": "",
+      "tcaUsuario": "",
+      "placa": "",
+      "espacio": null
+    },
+    {
+      "id": 209,
+      "nombre": "OSCAR ESCOBAR REYES",
+      "correo": "",
+      "jvpm": "JVPM-90208",
+      "grupo": "Grupo General",
+      "tipo": "Servicios Profesionales",
+      "horario": "Turno Rotativo",
+      "telefono": "",
+      "tcaUsuario": "",
+      "placa": "",
+      "espacio": null
+    }
+  ],
+  "staff": [
+    {
+      "nombre": "RODRIGO QUINTANILLA UMAÑA",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "VERONICA RAQUEL AYALA MOLINA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "MANUEL TERESA CAMPOS PALACIOS",
+      "rol": "Supervisor Médico",
+      "categoria": "Supervisores"
+    },
+    {
+      "nombre": "PATRICIA ABIGAIL TOBAR TOBAR",
+      "rol": "Personal Administrativo",
+      "categoria": "Administrativos"
+    },
+    {
+      "nombre": "ANDREA TERESA ORTIZ AGUILAR",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "JULIO JULIO GOMEZ JUAREZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "DIANA CALDERON QUINTANILLA",
+      "rol": "Supervisor Médico",
+      "categoria": "Supervisores"
+    },
+    {
+      "nombre": "DIANA DANIELA QUINTANILLA OSORIO",
+      "rol": "Personal Administrativo",
+      "categoria": "Administrativos"
+    },
+    {
+      "nombre": "DANIELA HENRIQUEZ ORELLANA",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "CLAUDIA VICTOR AYALA CAMPOS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "DIEGO MARROQUIN CRUZ",
+      "rol": "Supervisor Médico",
+      "categoria": "Supervisores"
+    },
+    {
+      "nombre": "DANIEL JENNIFER MEJIA SERRANO",
+      "rol": "Personal Administrativo",
+      "categoria": "Administrativos"
+    },
+    {
+      "nombre": "DANIEL ESCOBAR MELENDEZ",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "CARLOS VICTOR AYALA ESTRADA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "JULIO GUEVARA VALLE",
+      "rol": "Supervisor Médico",
+      "categoria": "Supervisores"
+    },
+    {
+      "nombre": "LILIANA BONILLA SALAZAR",
+      "rol": "Personal Administrativo",
+      "categoria": "Administrativos"
+    },
+    {
+      "nombre": "JOSE ROBERTO SORTO VENTURA",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "VALERIA ANDREA ROSALES GUARDADO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "DANIELA CARLOS CORTEZ PORTILLO",
+      "rol": "Supervisor Médico",
+      "categoria": "Supervisores"
+    },
+    {
+      "nombre": "ROBERTO ALVARADO CORTEZ",
+      "rol": "Personal Administrativo",
+      "categoria": "Administrativos"
+    },
+    {
+      "nombre": "DIANA CALDERON GOMEZ",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "MANUEL PALACIOS LOPEZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "TERESA XIMENA AYALA CASTRO",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "RODRIGO NAVARRO SANDOVAL",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "LILIANA RODRIGO CRUZ RAMOS",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "ANA AREVALO AYALA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "GABRIELA ERNESTO SORTO REYES",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "MONSERRAT CHAVEZ PINEDA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "EDUARDO UMAÑA SORTO",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "FERNANDO AREVALO TORRES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "EDUARDO PATRICIA MEJIA MOLINA",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "ELENA ANDREA UMAÑA OSORIO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "JULIO HECTOR LINARES LEMUS",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "MAURICIO ESCOBAR LARA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ANDRES CARMEN HENRIQUEZ SOLIS",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "ALEJANDRO MOLINA MIRANDA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "TERESA ZAVALA TOBAR",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "ELENA XIMENA GOMEZ VALLE",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "VALERIA NAVARRO PALACIOS",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "SOFIA CAMPOS ESCOBAR",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "MANUEL UMAÑA TOBAR",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "RAQUEL JUAREZ ORTIZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "GABRIELA RAMOS ESTRADA",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "RENE VALLE AGUILAR",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ESTEBAN DURAN FLORES",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "ANA ELENA ORTIZ LARA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "CARLOS SANDOVAL SOLIS",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "MANUEL RENE SERRANO TORRES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "MAURICIO DIEGO LINARES ALVARADO",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "VERONICA TERESA LOPEZ QUINTANILLA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "MONSERRAT BARAHONA LEMUS",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "LUCIA MARROQUIN MOLINA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "CLAUDIA LILIANA GUEVARA ROMERO",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "TERESA SOLIS RAMOS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "GABRIELA AYALA GOMEZ",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "RICARDO ORELLANA RAMOS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "CARMEN KEVIN BENITEZ ESCOBAR",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "LUCIA ESTRADA NAVARRO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "GABRIELA ESCOBAR GUEVARA",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "ANDRES ORTIZ LOPEZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "RICARDO SILVIA FLORES UMAÑA",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "LUIS DIANA MEJIA GUARDADO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ANA WENDY BARAHONA CAMPOS",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "RODRIGO QUINTANILLA SALAZAR",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "LILIANA AGUILAR FLORES",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "BEATRIZ AREVALO RIVAS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "WENDY PINEDA AREVALO",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "RAFAEL MARCOS VASQUEZ NOLASCO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "JOSE KEVIN SOLIS ALVARADO",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "DANIEL UMAÑA UMAÑA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "MONSERRAT FERNANDO LOPEZ PALACIOS",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "ESTEBAN GABRIELA BARAHONA CRUZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "RENE INGRID TOBAR LEMUS",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "INGRID AGUILAR NAVARRO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "MONSERRAT RECINOS BARAHONA",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "CLAUDIA WALTER DURAN ROMERO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "OSCAR CORTEZ MELENDEZ",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "MARCOS VERONICA TORRES MIRANDA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "NELSON REYES PORTILLO",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "XIMENA FERNANDO QUINTANILLA RIVAS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "FATIMA ESTEBAN BENITEZ BARAHONA",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "MANUEL SILVIA PORTILLO GUARDADO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "JAVIER REYES DURAN",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "RAQUEL RIVAS JUAREZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "SOFIA PATRICIA UMAÑA LARA",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "RAQUEL SERRANO GUARDADO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "JAVIER MOLINA GUARDADO",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "JULIO UMAÑA CALDERON",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "MONSERRAT UMAÑA PALACIOS",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "ROCIO HENRIQUEZ ORELLANA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "OSCAR KEVIN GUARDADO ROMERO",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "WALTER LARA RECINOS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "DANIELA OSORIO BARAHONA",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "DIEGO ELENA TORRES ESCOBAR",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "LUCIA TORRES TOBAR",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "VERONICA PORTILLO BONILLA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "JOSE VENTURA AGUILAR",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "MONSERRAT ESCOBAR ROMERO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "LILIANA SOLIS CHAVEZ",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "RODRIGO INGRID MOLINA GUEVARA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "NATALIA VALERIA MOLINA SOLIS",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "JOSE ANDRES MARROQUIN FLORES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "MANUEL ALEJANDRO VENTURA LEMUS",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "GERARDO CARMEN AYALA CASTRO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "FATIMA SORTO PALACIOS",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "LILIANA ZAVALA REYES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "RAFAEL MEJIA VASQUEZ",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "CARMEN CARLOS MIRANDA PINEDA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "KARLA NATALIA VASQUEZ TOBAR",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "VICTOR ROMERO VALLE",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ROBERTO HECTOR CAMPOS NAVARRO",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "ANA NAVARRO LEMUS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ABIGAIL DURAN MARROQUIN",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "DANIELA TOBAR FLORES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "LUCIA AREVALO FLORES",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "FERNANDO CORTEZ CASTRO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "LILIANA MELENDEZ ESTRADA",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "ELENA ZAVALA LOPEZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ABIGAIL CAMPOS DURAN",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "JOSE WENDY SANDOVAL VENTURA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "VERONICA SORTO SORTO",
+      "rol": "Médico Planilla",
+      "categoria": "Planilla"
+    },
+    {
+      "nombre": "RENE ROSALES ESCOBAR",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "KEVIN PATRICIA NOLASCO NAVARRO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "NELSON SORTO CAMPOS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "SOFIA CALDERON CORTEZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "JOSE PAOLA FUENTES MELENDEZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "RAFAEL MARCOS ESCOBAR GUARDADO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "MARIA LEMUS MARROQUIN",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "JULIO MAURICIO MOLINA QUINTANILLA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "KEVIN TOBAR RECINOS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "SILVIA ORTIZ AYALA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "NELSON GUARDADO PINEDA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "DANIEL FLORES NAVARRO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "DIANA ROSALES LEMUS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "JULIO RIVAS IRAHETA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "CARMEN ESTRADA REYES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ERNESTO MARIA RAMOS AGUILAR",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "RODRIGO OSORIO REYES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ESTEBAN BENITEZ GUEVARA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "RAQUEL JENNIFER NOLASCO AYALA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "RENE ROSALES RAMOS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "CARMEN PATRICIA RECINOS TOBAR",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "RENE UMAÑA FLORES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "VERONICA OSORIO VENTURA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "DIANA RODRIGO CRUZ RAMOS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "RICARDO BARAHONA PALACIOS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "NELSON VENTURA RIVAS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "DIANA CORTEZ LOPEZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "GERARDO ZAVALA ZAVALA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ANA WENDY BARAHONA CAMPOS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "OSCAR CAMPOS CAMPOS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "JENNIFER BARAHONA VASQUEZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "PATRICIA ORELLANA GUARDADO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "LUCIA RAFAEL ESTRADA TORRES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "FATIMA ROSALES GUEVARA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ROCIO BENITEZ SORTO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "VERONICA TERESA AGUILAR BONILLA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "XIMENA SERRANO NOLASCO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ELENA TERESA ROMERO LOPEZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "WENDY PABLO BARAHONA BARAHONA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "WENDY SANDOVAL SORTO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "MANUEL AYALA RAMOS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "LUIS CARLOS SALAZAR LOPEZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ESTEBAN ROMERO ALVARADO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "TERESA ORELLANA BARAHONA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "DANIELA RAMOS ESCOBAR",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "LUCIA ROMERO QUINTANILLA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "RODRIGO MARIA VENTURA FLORES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "NATALIA CALDERON NAVARRO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "LILIANA MAURICIO FLORES OSORIO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "CARLOS JUAREZ HENRIQUEZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "SILVIA RECINOS FUENTES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "DIEGO TORRES CHAVEZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ABIGAIL RAFAEL RIVAS BONILLA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "MANUEL RECINOS ORTIZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ELENA BONILLA NAVARRO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "RAFAEL PATRICIA ALVARADO SOLIS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "WALTER GUARDADO LEMUS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "OSCAR ESCOBAR REYES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "RICARDO NOLASCO UMAÑA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ANDRES RODRIGO MARROQUIN UMAÑA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ROBERTO RODRIGO FUENTES CHAVEZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "RICARDO MIRANDA MOLINA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ALEJANDRO SILVIA ORTIZ UMAÑA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "GERARDO BARAHONA HENRIQUEZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "ELENA DURAN DURAN",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "NELSON ORELLANA FUENTES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "INGRID QUINTANILLA PALACIOS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "TERESA INGRID TOBAR SORTO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "DANIEL ANA TORRES TORRES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "XIMENA FERNANDO NOLASCO SALAZAR",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "MARIO BEATRIZ ROSALES FUENTES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "PABLO RENE VASQUEZ MARROQUIN",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "DANIEL TERESA AREVALO SORTO",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "JULIO MARCOS NAVARRO LINARES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "GABRIELA ALEJANDRO PALACIOS BARAHONA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "VALERIA PALACIOS CAMPOS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "FATIMA REYES IRAHETA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "DIEGO CLAUDIA ROSALES AYALA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "RAFAEL GUARDADO VENTURA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "PATRICIA RICARDO GUARDADO CRUZ",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "DANIELA WENDY CHAVEZ AYALA",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "SILVIA SERRANO CAMPOS",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    },
+    {
+      "nombre": "BEATRIZ TORRES ROSALES",
+      "rol": "Médico Servicios Profesionales",
+      "categoria": "Servicios Profesionales"
+    }
+  ]
+}
