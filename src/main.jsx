@@ -4,7 +4,7 @@ import App from './App.jsx';
 import ErrorBoundary from './components/common/ErrorBoundary';
 import './index.css';
 
-// Manejador global para chunks dinámicos obsoletos tras un nuevo despliegue en Firebase Hosting
+// Manejador global para chunks dinámicos obsoletos tras un nuevo despliegue
 window.addEventListener('vite:preloadError', (event) => {
   console.warn('Vite detectó una nueva versión desplegada en el servidor. Recargando...', event);
   const lastReload = Number(sessionStorage.getItem('doctorsv_last_preload_reload') || '0');

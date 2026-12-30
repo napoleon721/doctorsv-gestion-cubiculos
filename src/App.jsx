@@ -8,7 +8,6 @@ import DoctorSVLogo from "./components/common/DoctorSVLogo";
 import SpaceMap from "./components/map/SpaceMap";
 import SpaceDetailModal from "./components/map/SpaceDetailModal";
 import ClaimSpaceModal from "./components/map/ClaimSpaceModal";
-import AuthPortal from "./components/auth/AuthPortal";
 
 // Carga diferida con recuperación automática ante nuevas versiones y hash mismatch
 function lazyWithRetry(componentImport) {
@@ -69,11 +68,9 @@ import {
   saveCloudQuincena,
   subscribeToCloudDailyLots,
   saveCloudDailyLots,
-} from "./services/firestoreSync";
+} from "./services/demoSync";
 import { generateDefaultQuincena } from "./constants/quincenaDefault";
 import { DEFAULT_DAILY_LOTS, findDailyLotsForSupervisor } from "./utils/dailyLotsParser";
-import { logoutFromFirebase, subscribeToAuthChanges } from "./services/firebaseAuth";
-import { isFirebaseConfigured } from "./services/firebase";
 import {
   fetchSpacesFromGoogleSheets,
   updateSpaceInGoogleSheets,
@@ -133,36 +130,10 @@ export default function App() {
     }
   });
 
-  // 2. Sesión multi-usuario (Doctor Master vs Doctor Operativo) con soporte para pestañas independientes
+  // Demo pública: sin inicio de sesión, entra directo como administrador con datos ficticios
   const [currentUser, setCurrentUser] = useState(() => {
-    // Modo demo (sin Firebase): entra directo como administrador con datos ficticios
-    if (!isFirebaseConfigured) {
-      const demo = getMasterUserInfo({ email: "demo.admin@gmail.com", name: "Usuario Demo" });
-      return { ...demo, name: "Usuario Demo (Master)", email: "demo.admin@gmail.com", role: "MASTER" };
-    }
-    try {
-      const sessionUser = sessionStorage.getItem("DOCTORSV_ACTIVE_USER_SESSION");
-      if (sessionUser) {
-        const parsed = JSON.parse(sessionUser);
-        if (parsed && isMasterUser({ email: parsed.email, name: parsed.name })) {
-          const masterInfo = getMasterUserInfo({ email: parsed.email, name: parsed.name });
-          return { ...parsed, ...masterInfo, role: "MASTER" };
-        }
-        return parsed;
-      }
-      const saved = localStorage.getItem("DOCTORSV_ACTIVE_USER_V2");
-      if (saved) {
-        const parsed = JSON.parse(saved);
-        if (parsed && isMasterUser({ email: parsed.email, name: parsed.name })) {
-          const masterInfo = getMasterUserInfo({ email: parsed.email, name: parsed.name });
-          return { ...parsed, ...masterInfo, role: "MASTER" };
-        }
-        return parsed;
-      }
-      return null;
-    } catch {
-      return null;
-    }
+    const demo = getMasterUserInfo({ email: "demo.admin@gmail.com", name: "Usuario Demo" });
+    return { ...demo, name: "Usuario Demo", email: "demo.admin@gmail.com", role: "MASTER" };
   });
 
   const [tab, setTab] = useState("mapa");
@@ -172,7 +143,6 @@ export default function App() {
   const [lastSyncTime, setLastSyncTime] = useState(null);
   const [checkInModalOpen, setCheckInModalOpen] = useState(false);
   const [checkInDefaultHorario, setCheckInDefaultHorario] = useState(null);
-  const [authPortalOpen, setAuthPortalOpen] = useState(false);
 
   function handleOpenCheckIn(targetHorario) {
     if (typeof targetHorario === "string") {
@@ -296,85 +266,6 @@ export default function App() {
     }
   });
   const [dailyLotsModalOpen, setDailyLotsModalOpen] = useState(false);
-
-  // Reconexión automática de sesión de Firebase Auth tras recargar página (solo si había sesión activa guardada)
-  useEffect(() => {
-    const unsubscribe = subscribeToAuthChanges((firebaseUser) => {
-      const hasSavedSession = sessionStorage.getItem("DOCTORSV_ACTIVE_USER_SESSION") || localStorage.getItem("DOCTORSV_ACTIVE_USER_V2");
-      if (!hasSavedSession) return;
-
-      if (firebaseUser && !currentUser) {
-        const email = safeLower(firebaseUser.email);
-        const displayName = firebaseUser.displayName || "";
-
-        // 1. Master y Jefaturas Administrativas
-        if (isMasterUser({ email, name: displayName, user: firebaseUser })) {
-          const masterInfo = getMasterUserInfo({ email, name: displayName, user: firebaseUser });
-          setCurrentUser({
-            ...masterInfo,
-            authProvider: "google",
-            loginTime: new Date().toLocaleTimeString("es-SV", { hour: "2-digit", minute: "2-digit" }),
-          });
-          return;
-        }
-
-        // 2. Supervisor
-        const sup = supervisores.find((s) => safeLower(s.correo) === email || isSameDoctor(s.nombre, displayName));
-        if (sup) {
-          setCurrentUser({
-            name: sup.nombre,
-            role: "SUPERVISOR",
-            supervisorId: sup.id,
-            puesto: sup.puesto,
-            spaceId: sup.puesto,
-            shift: sup.horario,
-            bloqueInicio: sup.bloqueInicio,
-            bloqueFin: sup.bloqueFin,
-            totalPuestos: sup.totalPuestos,
-            email: email,
-            photoURL: firebaseUser.photoURL || null,
-            authProvider: "google",
-            loginTime: new Date().toLocaleTimeString("es-SV", { hour: "2-digit", minute: "2-digit" }),
-          });
-          return;
-        }
-
-        // 3. Doctor o Personal Administrativo en Padrón
-        const doc = DOCTORES_EXCEL.find((d) => safeLower(d.correo) === email || isSameDoctor(d.nombre, displayName));
-        if (
-          doc?.categoria === "Administrativos" ||
-          doc?.rol === "Personal Administrativo" ||
-          isMasterUser({ email, name: doc?.nombre, user: firebaseUser })
-        ) {
-          const masterInfo = getMasterUserInfo({ email, name: doc?.nombre || displayName, user: firebaseUser });
-          setCurrentUser({
-            ...masterInfo,
-            authProvider: "google",
-            loginTime: new Date().toLocaleTimeString("es-SV", { hour: "2-digit", minute: "2-digit" }),
-          });
-          return;
-        }
-
-        setCurrentUser({
-          name: doc?.nombre || firebaseUser.displayName || email.split("@")[0],
-          role: "DOCTOR",
-          email: email,
-          photoURL: firebaseUser.photoURL || null,
-          shift: doc?.horario || "07:00 AM – 12:00 PM",
-          jvpm: doc?.jvpm || "Institucional",
-          grupo: doc?.grupo || "Grupo General",
-          tipo: doc?.tipo || "Planilla",
-          spaceId: null,
-          authProvider: "google",
-          loginTime: new Date().toLocaleTimeString("es-SV", { hour: "2-digit", minute: "2-digit" }),
-        });
-      }
-    });
-
-    return () => {
-      if (unsubscribe) unsubscribe();
-    };
-  }, [currentUser]);
 
   // Vincular al médico con su supervisor/lote (nómina, puesto sentado) para ofrecerle solo los puestos de su lote
   useEffect(() => {
@@ -1082,18 +973,6 @@ export default function App() {
     }
   }, [dailyLots]);
 
-  useEffect(() => {
-    try {
-      if (currentUser) {
-        sessionStorage.setItem("DOCTORSV_ACTIVE_USER_SESSION", JSON.stringify(currentUser));
-        localStorage.setItem("DOCTORSV_ACTIVE_USER_V2", JSON.stringify(currentUser));
-      } else {
-        sessionStorage.removeItem("DOCTORSV_ACTIVE_USER_SESSION");
-      }
-    } catch (e) {
-      console.error("Error saving user session:", e);
-    }
-  }, [currentUser]);
 
   useEffect(() => {
     try {
@@ -2318,19 +2197,6 @@ export default function App() {
     setCurrentUser((prev) => (prev ? { ...prev, spaceId: null } : null));
   }
 
-  // Deslogueo completo: libera el puesto si estaba ocupado y abre el portal
-  function handleLogout() {
-    if (currentUser?.role === "DOCTOR" && currentUser?.spaceId) {
-      handleReleaseMySpace();
-    }
-    sessionStorage.removeItem("DOCTORSV_ACTIVE_USER_SESSION");
-    localStorage.removeItem("DOCTORSV_ACTIVE_USER_V2");
-    logoutFromFirebase();
-    setCurrentUser(null);
-    setTab("mapa");
-    setAuthPortalOpen(true);
-  }
-
   function handleSpaceClick(space) {
     if (currentUser?.role === "DOCTOR") {
       setClaimModalSpace(space);
@@ -3148,9 +3014,7 @@ export default function App() {
         lastSyncTime={lastSyncTime}
         onOpenCheckIn={handleOpenCheckIn}
         currentUser={currentUser}
-        onLogout={handleLogout}
         onReleaseMySpace={handleReleaseMySpace}
-        onOpenAuthPortal={() => setAuthPortalOpen(true)}
         onOpenShiftConfig={() => setShiftConfigOpen(true)}
         onOpenSupervisorConfig={() => setSupervisorConfigOpen(true)}
         onOpenDailyLots={() => setDailyLotsModalOpen(true)}
@@ -3379,62 +3243,6 @@ export default function App() {
             handleReleaseMySpace();
             setClaimModalSpace(null);
           }}
-        />
-      )}
-
-      {/* Portal de Acceso Multi-Usuario (Doctor Master vs Supervisor vs Doctor Operativo) */}
-      {(authPortalOpen || !currentUser) && (
-        <AuthPortal
-          onLoginMaster={(masterData) => {
-            setCurrentUser(masterData || {
-              role: "MASTER",
-              name: "Dr. Liliana Bonilla (Master Admin)",
-              email: "liliana.bonilla@demo-clinica.sv",
-              shift: "Turno Completo"
-            });
-            setAuthPortalOpen(false);
-            setTab("mapa");
-          }}
-          onLoginDoctor={(doctorData) => {
-            if (isMasterUser({ email: doctorData?.email, name: doctorData?.name })) {
-              const masterInfo = getMasterUserInfo({ email: doctorData?.email, name: doctorData?.name });
-              setCurrentUser({ ...doctorData, ...masterInfo, role: "MASTER" });
-              setAuthPortalOpen(false);
-              setTab("mapa");
-              return;
-            }
-            setCurrentUser(doctorData);
-            if (doctorData?.supervisorId && doctorData?.name) {
-              setRosters((prev) => {
-                const supId = doctorData.supervisorId;
-                const shiftKey = doctorData.shift ? `${supId}__${doctorData.shift}` : null;
-                const prevList = prev[supId] || [];
-                const nextList = prevList.some((n) => isSameDoctor(n, doctorData.name))
-                  ? prevList
-                  : [...prevList, doctorData.name];
-
-                const next = { ...prev, [supId]: nextList };
-                if (shiftKey) {
-                  const prevShiftList = prev[shiftKey] || [];
-                  next[shiftKey] = prevShiftList.some((n) => isSameDoctor(n, doctorData.name))
-                    ? prevShiftList
-                    : [...prevShiftList, doctorData.name];
-                }
-                return next;
-              });
-            }
-            setAuthPortalOpen(false);
-            setTab("mapa");
-          }}
-          onLoginSupervisor={(supervisorData) => {
-            setCurrentUser(supervisorData);
-            setAuthPortalOpen(false);
-            setTab("asistencia");
-          }}
-          onClose={currentUser ? () => setAuthPortalOpen(false) : null}
-          isModal={!!currentUser}
-          horarios={horarios}
-          supervisores={supervisores}
         />
       )}
 

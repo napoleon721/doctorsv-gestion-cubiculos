@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from "react";
 import {
   LayoutGrid, Warehouse, Stethoscope, FileClock,
-  RefreshCw, LogIn, Sparkles, UserCheck, CheckCircle2,
-  Shield, LogOut, Laptop, User, FileSpreadsheet, Clock,
+  RefreshCw, Sparkles, UserCheck, CheckCircle2,
+  Shield, Laptop, User, FileSpreadsheet, Clock,
   Package, X, Check
 } from "lucide-react";
 import DoctorSVLogo from "./DoctorSVLogo";
@@ -16,9 +16,7 @@ export default function Header({
   lastSyncTime = null,
   onOpenCheckIn,
   currentUser = null,
-  onLogout,
   onReleaseMySpace,
-  onOpenAuthPortal,
   onOpenShiftConfig,
   onOpenSupervisorConfig,
   onOpenLiveReport,
@@ -217,19 +215,6 @@ export default function Header({
                 </button>
               )}
 
-              <button
-                type="button"
-                onClick={() => {
-                  if (window.confirm("¿Deseas finalizar tu jornada y salir?")) {
-                    onLogout();
-                  }
-                }}
-                className="flex items-center gap-1 rounded-xl px-2 py-1.5 text-[11px] font-extrabold text-white bg-rose-600 hover:bg-rose-700 active:scale-95 shadow-xs transition-all cursor-pointer"
-                title="Salir"
-              >
-                <LogOut size={12} />
-                <span className="hidden sm:inline">Salir</span>
-              </button>
             </div>
           ) : isSupervisorRole ? (
             /* SESIÓN DE SUPERVISOR */
@@ -251,40 +236,19 @@ export default function Header({
                   </span>
                 )}
               </div>
-              <button
-                type="button"
-                onClick={onLogout}
-                className="p-1.5 rounded-xl border border-slate-200 bg-white text-slate-600 hover:text-rose-600 hover:border-rose-300 transition-colors shadow-2xs cursor-pointer"
-                title="Cerrar sesión"
-              >
-                <LogOut size={13} />
-              </button>
             </div>
           ) : isMasterRole ? (
             /* SESIÓN DE MASTER */
             <div className="flex items-center gap-1.5">
-              <button
-                type="button"
-                onClick={onLogout}
-                className="flex items-center gap-1 rounded-xl border border-slate-200 bg-white hover:bg-rose-50 hover:text-rose-700 hover:border-rose-200 px-2 py-1.5 text-[11px] font-bold text-slate-700 transition-colors shadow-2xs cursor-pointer"
-                title="Cerrar sesión de Doctor Master"
+              <span
+                className="flex items-center gap-1 rounded-xl border border-amber-200 bg-amber-50 px-2 py-1.5 text-[11px] font-bold text-amber-800 shadow-2xs"
+                title="Demo pública con datos ficticios"
               >
-                <LogOut size={12} />
-                <span className="hidden sm:inline">Salir</span>
-              </button>
+                <span className="hidden sm:inline">Demo · datos ficticios</span>
+                <span className="sm:hidden">Demo</span>
+              </span>
             </div>
-          ) : (
-            /* BOTÓN DE ACCESO */
-            <button
-              type="button"
-              onClick={onOpenAuthPortal}
-              className="flex items-center gap-1.5 rounded-xl px-2.5 sm:px-3 py-1.5 text-[12px] font-black text-white shadow-xs transition hover:brightness-110 active:scale-95 cursor-pointer"
-              style={{ background: "linear-gradient(135deg, #0048B5 0%, #0095FF 100%)" }}
-            >
-              <LogIn size={13} />
-              <span>Acceso</span>
-            </button>
-          )}
+          ) : null}
         </div>
 
         {/* ============================================================== */}

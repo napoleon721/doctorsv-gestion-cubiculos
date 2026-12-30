@@ -4,9 +4,9 @@ Aplicación web para operar una sede de telemedicina con 140 cubículos: quién 
 
 La desarrollé como **Lead Full-Stack** para una clínica en El Salvador (julio a septiembre de 2026).
 
-> **Demo con datos ficticios.** Este repositorio es una versión pública del proyecto. Todos los nombres, correos, teléfonos y números de registro son inventados. El código de producción y los datos reales se mantienen privados.
+> **Demo con datos ficticios.** Este repositorio es una muestra pública del dashboard. Todos los nombres, correos, teléfonos y números de registro son inventados. Para la demo quité el inicio de sesión y la base de datos en la nube: los cambios solo se guardan en tu navegador. El código de producción y los datos reales se mantienen privados.
 
-**[Ver demo en vivo →](https://napoleon721.github.io/doctorsv-gestion-cubiculos/)** (entra directo como administrador, sin login)
+**[Ver demo en vivo →](https://napoleon721.github.io/doctorsv-gestion-cubiculos/)** (se abre directo en el dashboard, sin iniciar sesión)
 
 ![Mapa de cubículos](docs/capturas/01-mapa.jpg)
 
@@ -21,7 +21,6 @@ La asignación de puestos, la asistencia y el inventario estaban repartidos en h
 | **Padrón de médicos** | Unas 300 personas con rol, categoría (planilla, servicios profesionales, administrativo), turno y puesto asignado. |
 | **Inventario de bodega** | Stock de PC, monitores, mouse, headsets, hubs y cables, con alertas de stock crítico y balance consolidado de hardware por sede. |
 | **Auditoría e historial** | Bitácora de traslados, reemplazos por falla y mantenimientos. |
-| **Roles y acceso** | Control de acceso por roles (Master, Supervisor y Doctor) con inicio de sesión de Google institucional. |
 
 ## Capturas
 
@@ -34,9 +33,9 @@ La asignación de puestos, la asistencia y el inventario estaban repartidos en h
 ## Stack
 
 - **Frontend:** React 18, Vite, Tailwind CSS, Recharts y Lucide.
-- **Backend y datos:** Firebase (Firestore con transacciones y sincronización en tiempo real, Authentication con Google) en Google Cloud.
 - **Integraciones:** Google Sheets mediante Google Apps Script (webhook) para importar nóminas y lotes.
-- **Otros:** carga diferida de módulos (code splitting), control de conflictos entre pestañas y dispositivos, y exportación a CSV.
+- **Otros:** carga diferida de módulos (code splitting), persistencia local y exportación a CSV.
+- **En producción** (no incluido en esta demo): Firebase en Google Cloud, con Firestore en tiempo real e inicio de sesión con Google por roles (Master, Supervisor y Doctor).
 
 ## Correr en local
 
@@ -49,16 +48,16 @@ npm install
 npm run dev
 ```
 
-Sin variables de entorno, la app arranca en **modo demo**: usa solo los datos ficticios locales y entra como administrador. Para conectarla a tu propio Firebase, copia `.env.example` a `.env` y llena los valores.
+La app abre directo en el dashboard con los datos ficticios de `src/constants/excelData.json`. No necesita cuentas, claves ni base de datos.
 
 ## Estructura
 
 ```
 src/
 ├── components/   mapa, asistencia, médicos, bodega, historial, auth, config
-├── services/     Firebase (Firestore y Auth) y Google Sheets
+├── services/     integración con Google Sheets y almacenamiento local de la demo
 ├── utils/        parsers de nómina y lotes, helpers de roles
-└── constants/    datos ficticios de demostración y configuración de la sede
+└── constants/    datos ficticios y configuración de la sede
 google-apps-script/   script para la integración con Google Sheets
 ```
 
